@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:54:04.025091+00:00",
+  "generated_at": "2026-11-29T20:50:19.271503+00:00",
   "markets": 1344,
   "binance_rows": 64800,
   "train_days": 21,
@@ -21,40 +21,40 @@
   ],
   "fee_model": "0.07 * price * (1 - price) per share for eligible crypto taker entry",
   "model": "minute_from_15m_open + current_move_bucket, trained only on prior 21 Binance days",
-  "candidate_observations": 2216,
+  "candidate_observations": 2225,
   "calibration": {
-    "brier_score": 0.22976598,
-    "mean_model_probability": 0.667776,
-    "observed_win_rate": 0.633574,
+    "brier_score": 0.23120059,
+    "mean_model_probability": 0.666079,
+    "observed_win_rate": 0.629213,
     "calibration_bins": [
       {
         "probability_range": "[0.5,0.6)",
-        "observations": 443,
-        "mean_model_probability": 0.563451,
-        "observed_win_rate": 0.562077
+        "observations": 464,
+        "mean_model_probability": 0.563686,
+        "observed_win_rate": 0.55819
       },
       {
         "probability_range": "[0.6,0.7)",
-        "observations": 878,
-        "mean_model_probability": 0.647464,
-        "observed_win_rate": 0.612756
+        "observations": 887,
+        "mean_model_probability": 0.648043,
+        "observed_win_rate": 0.612176
       },
       {
         "probability_range": "[0.7,0.8)",
-        "observations": 824,
-        "mean_model_probability": 0.730855,
-        "observed_win_rate": 0.679612
+        "observations": 798,
+        "mean_model_probability": 0.729215,
+        "observed_win_rate": 0.672932
       },
       {
         "probability_range": "[0.8,0.9)",
-        "observations": 64,
-        "mean_model_probability": 0.830378,
-        "observed_win_rate": 0.78125
+        "observations": 68,
+        "mean_model_probability": 0.830419,
+        "observed_win_rate": 0.779412
       },
       {
         "probability_range": "[0.9,1.0]",
-        "observations": 7,
-        "mean_model_probability": 0.905673,
+        "observations": 8,
+        "mean_model_probability": 0.909964,
         "observed_win_rate": 1.0
       }
     ]
@@ -73,57 +73,26 @@
       "edge_threshold": 0.03,
       "entry_minute": 3,
       "execution_buffer": 0.0,
-      "trades": 758,
-      "wins": 454,
-      "losses": 304,
-      "win_rate": 59.89,
-      "net_pnl_per_trade": 0.079049,
-      "return_on_cost_percent": 15.205
+      "trades": 755,
+      "wins": 443,
+      "losses": 312,
+      "win_rate": 58.68,
+      "net_pnl_per_trade": 0.06779,
+      "return_on_cost_percent": 13.062
     },
     {
       "edge_threshold": 0.03,
       "entry_minute": 5,
       "execution_buffer": 0.0,
-      "trades": 623,
-      "wins": 378,
-      "losses": 245,
-      "win_rate": 60.67,
-      "net_pnl_per_trade": 0.067504,
-      "return_on_cost_percent": 12.518
+      "trades": 617,
+      "wins": 377,
+      "losses": 240,
+      "win_rate": 61.1,
+      "net_pnl_per_trade": 0.073815,
+      "return_on_cost_percent": 13.741
     },
     {
       "edge_threshold": 0.05,
-      "entry_minute": 1,
-      "execution_buffer": 0.0,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 3,
-      "execution_buffer": 0.0,
-      "trades": 699,
-      "wins": 411,
-      "losses": 288,
-      "win_rate": 58.8,
-      "net_pnl_per_trade": 0.076572,
-      "return_on_cost_percent": 14.973
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 5,
-      "execution_buffer": 0.0,
-      "trades": 542,
-      "wins": 339,
-      "losses": 203,
-      "win_rate": 62.55,
-      "net_pnl_per_trade": 0.10175,
-      "return_on_cost_percent": 19.429
-    },
-    {
-      "edge_threshold": 0.1,
       "entry_minute": 1,
       "execution_buffer": 0.0,
       "trades": 0,
@@ -132,248 +101,93 @@
       "return_on_cost_percent": null
     },
     {
-      "edge_threshold": 0.1,
+      "edge_threshold": 0.05,
       "entry_minute": 3,
       "execution_buffer": 0.0,
-      "trades": 521,
-      "wins": 304,
-      "losses": 217,
-      "win_rate": 58.35,
-      "net_pnl_per_trade": 0.093192,
-      "return_on_cost_percent": 19.007
+      "trades": 696,
+      "wins": 403,
+      "losses": 293,
+      "win_rate": 57.9,
+      "net_pnl_per_trade": 0.068287,
+      "return_on_cost_percent": 13.37
     },
     {
-      "edge_threshold": 0.1,
+      "edge_threshold": 0.05,
       "entry_minute": 5,
       "execution_buffer": 0.0,
-      "trades": 400,
-      "wins": 233,
-      "losses": 167,
-      "win_rate": 58.25,
-      "net_pnl_per_trade": 0.092179,
-      "return_on_cost_percent": 18.8
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 1,
-      "execution_buffer": 0.005,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 3,
-      "execution_buffer": 0.005,
-      "trades": 747,
-      "wins": 447,
-      "losses": 300,
-      "win_rate": 59.84,
-      "net_pnl_per_trade": 0.075339,
-      "return_on_cost_percent": 14.404
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 5,
-      "execution_buffer": 0.005,
-      "trades": 600,
-      "wins": 370,
-      "losses": 230,
-      "win_rate": 61.67,
-      "net_pnl_per_trade": 0.076652,
-      "return_on_cost_percent": 14.194
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 1,
-      "execution_buffer": 0.005,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 3,
-      "execution_buffer": 0.005,
-      "trades": 678,
-      "wins": 400,
-      "losses": 278,
-      "win_rate": 59.0,
-      "net_pnl_per_trade": 0.076133,
-      "return_on_cost_percent": 14.817
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 5,
-      "execution_buffer": 0.005,
-      "trades": 520,
-      "wins": 323,
-      "losses": 197,
-      "win_rate": 62.12,
-      "net_pnl_per_trade": 0.096877,
-      "return_on_cost_percent": 18.478
-    },
-    {
-      "edge_threshold": 0.1,
-      "entry_minute": 1,
-      "execution_buffer": 0.005,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.1,
-      "entry_minute": 3,
-      "execution_buffer": 0.005,
-      "trades": 504,
-      "wins": 293,
-      "losses": 211,
-      "win_rate": 58.13,
-      "net_pnl_per_trade": 0.089217,
-      "return_on_cost_percent": 18.129
-    },
-    {
-      "edge_threshold": 0.1,
-      "entry_minute": 5,
-      "execution_buffer": 0.005,
-      "trades": 384,
-      "wins": 221,
-      "losses": 163,
-      "win_rate": 57.55,
-      "net_pnl_per_trade": 0.082515,
-      "return_on_cost_percent": 16.737
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 1,
-      "execution_buffer": 0.01,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 3,
-      "execution_buffer": 0.01,
-      "trades": 731,
-      "wins": 436,
-      "losses": 295,
-      "win_rate": 59.64,
-      "net_pnl_per_trade": 0.070627,
-      "return_on_cost_percent": 13.432
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 5,
-      "execution_buffer": 0.01,
-      "trades": 581,
-      "wins": 359,
-      "losses": 222,
-      "win_rate": 61.79,
-      "net_pnl_per_trade": 0.076331,
-      "return_on_cost_percent": 14.094
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 1,
-      "execution_buffer": 0.01,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 3,
-      "execution_buffer": 0.01,
-      "trades": 662,
-      "wins": 394,
-      "losses": 268,
-      "win_rate": 59.52,
-      "net_pnl_per_trade": 0.078454,
-      "return_on_cost_percent": 15.183
-    },
-    {
-      "edge_threshold": 0.05,
-      "entry_minute": 5,
-      "execution_buffer": 0.01,
-      "trades": 513,
-      "wins": 319,
-      "losses": 194,
-      "win_rate": 62.18,
-      "net_pnl_per_trade": 0.093551,
-      "return_on_cost_percent": 17.709
-    },
-    {
-      "edge_threshold": 0.1,
-      "entry_minute": 1,
-      "execution_buffer": 0.01,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.1,
-      "entry_minute": 3,
-      "execution_buffer": 0.01,
-      "trades": 488,
-      "wins": 285,
-      "losses": 203,
-      "win_rate": 58.4,
-      "net_pnl_per_trade": 0.089719,
-      "return_on_cost_percent": 18.151
-    },
-    {
-      "edge_threshold": 0.1,
-      "entry_minute": 5,
-      "execution_buffer": 0.01,
-      "trades": 370,
-      "wins": 210,
-      "losses": 160,
-      "win_rate": 56.76,
-      "net_pnl_per_trade": 0.072518,
-      "return_on_cost_percent": 14.649
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 1,
-      "execution_buffer": 0.02,
-      "trades": 0,
-      "win_rate": null,
-      "net_pnl_per_trade": null,
-      "return_on_cost_percent": null
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 3,
-      "execution_buffer": 0.02,
-      "trades": 700,
-      "wins": 412,
-      "losses": 288,
-      "win_rate": 58.86,
-      "net_pnl_per_trade": 0.056932,
-      "return_on_cost_percent": 10.709
-    },
-    {
-      "edge_threshold": 0.03,
-      "entry_minute": 5,
-      "execution_buffer": 0.02,
-      "trades": 543,
+      "trades": 538,
       "wins": 340,
-      "losses": 203,
-      "win_rate": 62.62,
-      "net_pnl_per_trade": 0.082163,
-      "return_on_cost_percent": 15.104
+      "losses": 198,
+      "win_rate": 63.2,
+      "net_pnl_per_trade": 0.110165,
+      "return_on_cost_percent": 21.112
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 1,
+      "execution_buffer": 0.0,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 3,
+      "execution_buffer": 0.0,
+      "trades": 516,
+      "wins": 295,
+      "losses": 221,
+      "win_rate": 57.17,
+      "net_pnl_per_trade": 0.08237,
+      "return_on_cost_percent": 16.833
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 5,
+      "execution_buffer": 0.0,
+      "trades": 396,
+      "wins": 237,
+      "losses": 159,
+      "win_rate": 59.85,
+      "net_pnl_per_trade": 0.10869,
+      "return_on_cost_percent": 22.191
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 1,
+      "execution_buffer": 0.005,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 3,
+      "execution_buffer": 0.005,
+      "trades": 744,
+      "wins": 437,
+      "losses": 307,
+      "win_rate": 58.74,
+      "net_pnl_per_trade": 0.065023,
+      "return_on_cost_percent": 12.448
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 5,
+      "execution_buffer": 0.005,
+      "trades": 593,
+      "wins": 369,
+      "losses": 224,
+      "win_rate": 62.23,
+      "net_pnl_per_trade": 0.084545,
+      "return_on_cost_percent": 15.723
     },
     {
       "edge_threshold": 0.05,
       "entry_minute": 1,
-      "execution_buffer": 0.02,
+      "execution_buffer": 0.005,
       "trades": 0,
       "win_rate": null,
       "net_pnl_per_trade": null,
@@ -382,24 +196,210 @@
     {
       "edge_threshold": 0.05,
       "entry_minute": 3,
-      "execution_buffer": 0.02,
-      "trades": 631,
-      "wins": 372,
-      "losses": 259,
-      "win_rate": 58.95,
-      "net_pnl_per_trade": 0.067198,
-      "return_on_cost_percent": 12.865
+      "execution_buffer": 0.005,
+      "trades": 675,
+      "wins": 392,
+      "losses": 283,
+      "win_rate": 58.07,
+      "net_pnl_per_trade": 0.067611,
+      "return_on_cost_percent": 13.176
     },
     {
       "edge_threshold": 0.05,
       "entry_minute": 5,
-      "execution_buffer": 0.02,
-      "trades": 482,
-      "wins": 294,
+      "execution_buffer": 0.005,
+      "trades": 517,
+      "wins": 325,
+      "losses": 192,
+      "win_rate": 62.86,
+      "net_pnl_per_trade": 0.106074,
+      "return_on_cost_percent": 20.299
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 1,
+      "execution_buffer": 0.005,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 3,
+      "execution_buffer": 0.005,
+      "trades": 499,
+      "wins": 285,
+      "losses": 214,
+      "win_rate": 57.11,
+      "net_pnl_per_trade": 0.08022,
+      "return_on_cost_percent": 16.341
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 5,
+      "execution_buffer": 0.005,
+      "trades": 380,
+      "wins": 225,
+      "losses": 155,
+      "win_rate": 59.21,
+      "net_pnl_per_trade": 0.099672,
+      "return_on_cost_percent": 20.241
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 1,
+      "execution_buffer": 0.01,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 3,
+      "execution_buffer": 0.01,
+      "trades": 726,
+      "wins": 425,
+      "losses": 301,
+      "win_rate": 58.54,
+      "net_pnl_per_trade": 0.060531,
+      "return_on_cost_percent": 11.533
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 5,
+      "execution_buffer": 0.01,
+      "trades": 574,
+      "wins": 359,
+      "losses": 215,
+      "win_rate": 62.54,
+      "net_pnl_per_trade": 0.086131,
+      "return_on_cost_percent": 15.971
+    },
+    {
+      "edge_threshold": 0.05,
+      "entry_minute": 1,
+      "execution_buffer": 0.01,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.05,
+      "entry_minute": 3,
+      "execution_buffer": 0.01,
+      "trades": 661,
+      "wins": 386,
+      "losses": 275,
+      "win_rate": 58.4,
+      "net_pnl_per_trade": 0.067905,
+      "return_on_cost_percent": 13.158
+    },
+    {
+      "edge_threshold": 0.05,
+      "entry_minute": 5,
+      "execution_buffer": 0.01,
+      "trades": 510,
+      "wins": 322,
       "losses": 188,
-      "win_rate": 61.0,
-      "net_pnl_per_trade": 0.077761,
-      "return_on_cost_percent": 14.611
+      "win_rate": 63.14,
+      "net_pnl_per_trade": 0.104628,
+      "return_on_cost_percent": 19.863
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 1,
+      "execution_buffer": 0.01,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 3,
+      "execution_buffer": 0.01,
+      "trades": 483,
+      "wins": 277,
+      "losses": 206,
+      "win_rate": 57.35,
+      "net_pnl_per_trade": 0.080275,
+      "return_on_cost_percent": 16.276
+    },
+    {
+      "edge_threshold": 0.1,
+      "entry_minute": 5,
+      "execution_buffer": 0.01,
+      "trades": 366,
+      "wins": 213,
+      "losses": 153,
+      "win_rate": 58.2,
+      "net_pnl_per_trade": 0.088019,
+      "return_on_cost_percent": 17.819
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 1,
+      "execution_buffer": 0.02,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 3,
+      "execution_buffer": 0.02,
+      "trades": 697,
+      "wins": 404,
+      "losses": 293,
+      "win_rate": 57.96,
+      "net_pnl_per_trade": 0.048659,
+      "return_on_cost_percent": 9.164
+    },
+    {
+      "edge_threshold": 0.03,
+      "entry_minute": 5,
+      "execution_buffer": 0.02,
+      "trades": 539,
+      "wins": 341,
+      "losses": 198,
+      "win_rate": 63.27,
+      "net_pnl_per_trade": 0.09056,
+      "return_on_cost_percent": 16.706
+    },
+    {
+      "edge_threshold": 0.05,
+      "entry_minute": 1,
+      "execution_buffer": 0.02,
+      "trades": 0,
+      "win_rate": null,
+      "net_pnl_per_trade": null,
+      "return_on_cost_percent": null
+    },
+    {
+      "edge_threshold": 0.05,
+      "entry_minute": 3,
+      "execution_buffer": 0.02,
+      "trades": 629,
+      "wins": 363,
+      "losses": 266,
+      "win_rate": 57.71,
+      "net_pnl_per_trade": 0.055426,
+      "return_on_cost_percent": 10.624
+    },
+    {
+      "edge_threshold": 0.05,
+      "entry_minute": 5,
+      "execution_buffer": 0.02,
+      "trades": 477,
+      "wins": 296,
+      "losses": 181,
+      "win_rate": 62.05,
+      "net_pnl_per_trade": 0.089642,
+      "return_on_cost_percent": 16.885
     },
     {
       "edge_threshold": 0.1,
@@ -414,2433 +414,26 @@
       "edge_threshold": 0.1,
       "entry_minute": 3,
       "execution_buffer": 0.02,
-      "trades": 451,
-      "wins": 258,
+      "trades": 444,
+      "wins": 251,
       "losses": 193,
-      "win_rate": 57.21,
-      "net_pnl_per_trade": 0.072473,
-      "return_on_cost_percent": 14.506
+      "win_rate": 56.53,
+      "net_pnl_per_trade": 0.067117,
+      "return_on_cost_percent": 13.472
     },
     {
       "edge_threshold": 0.1,
       "entry_minute": 5,
       "execution_buffer": 0.02,
-      "trades": 339,
-      "wins": 192,
-      "losses": 147,
-      "win_rate": 56.64,
-      "net_pnl_per_trade": 0.070686,
-      "return_on_cost_percent": 14.26
+      "trades": 333,
+      "wins": 194,
+      "losses": 139,
+      "win_rate": 58.26,
+      "net_pnl_per_trade": 0.088259,
+      "return_on_cost_percent": 17.854
     }
   ],
   "candidates": [
-    {
-      "slug": "btc-updown-15m-1794727800",
-      "market_end": "2026-11-15T07:45:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.728723,
-      "market_price": 0.535,
-      "gross_edge": 0.193723,
-      "net_edge_by_buffer": {
-        "0.000": 0.176309,
-        "0.005": 0.171335,
-        "0.010": 0.166365,
-        "0.020": 0.156435
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.535,
-        "0.005": 0.54,
-        "0.010": 0.545,
-        "0.020": 0.555
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017414,
-        "0.005": 0.017388,
-        "0.010": 0.017358,
-        "0.020": 0.017288
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794727800",
-      "market_end": "2026-11-15T07:45:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.793427,
-      "market_price": 0.695,
-      "gross_edge": 0.098427,
-      "net_edge_by_buffer": {
-        "0.000": 0.083589,
-        "0.005": 0.078727,
-        "0.010": 0.073869,
-        "0.020": 0.064163
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.695,
-        "0.005": 0.7,
-        "0.010": 0.705,
-        "0.020": 0.715
-      },
-      "fee_by_buffer": {
-        "0.000": 0.014838,
-        "0.005": 0.0147,
-        "0.010": 0.014558,
-        "0.020": 0.014264
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794728700",
-      "market_end": "2026-11-15T08:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.75969,
-      "market_price": 0.615,
-      "gross_edge": 0.14469,
-      "net_edge_by_buffer": {
-        "0.000": 0.128116,
-        "0.005": 0.123198,
-        "0.010": 0.118284,
-        "0.020": 0.108466
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.615,
-        "0.005": 0.62,
-        "0.010": 0.625,
-        "0.020": 0.635
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016574,
-        "0.005": 0.016492,
-        "0.010": 0.016406,
-        "0.020": 0.016224
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794728700",
-      "market_end": "2026-11-15T08:00:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.750903,
-      "market_price": 0.625,
-      "gross_edge": 0.125903,
-      "net_edge_by_buffer": {
-        "0.000": 0.109496,
-        "0.005": 0.104586,
-        "0.010": 0.099678,
-        "0.020": 0.089874
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.625,
-        "0.005": 0.63,
-        "0.010": 0.635,
-        "0.020": 0.645
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016406,
-        "0.005": 0.016317,
-        "0.010": 0.016224,
-        "0.020": 0.016028
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794729600",
-      "market_end": "2026-11-15T08:15:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.756757,
-      "market_price": 0.655,
-      "gross_edge": 0.101757,
-      "net_edge_by_buffer": {
-        "0.000": 0.085939,
-        "0.005": 0.081049,
-        "0.010": 0.076163,
-        "0.020": 0.066401
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.655,
-        "0.005": 0.66,
-        "0.010": 0.665,
-        "0.020": 0.675
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015818,
-        "0.005": 0.015708,
-        "0.010": 0.015594,
-        "0.020": 0.015356
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794729600",
-      "market_end": "2026-11-15T08:15:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.737113,
-      "market_price": 0.385,
-      "gross_edge": 0.352113,
-      "net_edge_by_buffer": {
-        "0.000": 0.335539,
-        "0.005": 0.33046,
-        "0.010": 0.325385,
-        "0.020": 0.315245
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.385,
-        "0.005": 0.39,
-        "0.010": 0.395,
-        "0.020": 0.405
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016574,
-        "0.005": 0.016653,
-        "0.010": 0.016728,
-        "0.020": 0.016868
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794730500",
-      "market_end": "2026-11-15T08:30:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.620902,
-      "market_price": 0.505,
-      "gross_edge": 0.115902,
-      "net_edge_by_buffer": {
-        "0.000": 0.098403,
-        "0.005": 0.093409,
-        "0.010": 0.088417,
-        "0.020": 0.078445
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.505,
-        "0.005": 0.51,
-        "0.010": 0.515,
-        "0.020": 0.525
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017498,
-        "0.005": 0.017493,
-        "0.010": 0.017484,
-        "0.020": 0.017456
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794730500",
-      "market_end": "2026-11-15T08:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.56872,
-      "market_price": 0.345,
-      "gross_edge": 0.22372,
-      "net_edge_by_buffer": {
-        "0.000": 0.207902,
-        "0.005": 0.202795,
-        "0.010": 0.197692,
-        "0.020": 0.187496
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.345,
-        "0.005": 0.35,
-        "0.010": 0.355,
-        "0.020": 0.365
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015818,
-        "0.005": 0.015925,
-        "0.010": 0.016028,
-        "0.020": 0.016224
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794732300",
-      "market_end": "2026-11-15T09:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.618852,
-      "market_price": 0.415,
-      "gross_edge": 0.203852,
-      "net_edge_by_buffer": {
-        "0.000": 0.186858,
-        "0.005": 0.1818,
-        "0.010": 0.176746,
-        "0.020": 0.166648
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.415,
-        "0.005": 0.42,
-        "0.010": 0.425,
-        "0.020": 0.435
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016994,
-        "0.005": 0.017052,
-        "0.010": 0.017106,
-        "0.020": 0.017204
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794732300",
-      "market_end": "2026-11-15T09:00:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.653367,
-      "market_price": 0.595,
-      "gross_edge": 0.058367,
-      "net_edge_by_buffer": {
-        "0.000": 0.041498,
-        "0.005": 0.036567,
-        "0.010": 0.031638,
-        "0.020": 0.021792
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.595,
-        "0.005": 0.6,
-        "0.010": 0.605,
-        "0.020": 0.615
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016868,
-        "0.005": 0.0168,
-        "0.010": 0.016728,
-        "0.020": 0.016574
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794735000",
-      "market_end": "2026-11-15T09:45:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.75969,
-      "market_price": 0.615,
-      "gross_edge": 0.14469,
-      "net_edge_by_buffer": {
-        "0.000": 0.128116,
-        "0.005": 0.123198,
-        "0.010": 0.118284,
-        "0.020": 0.108466
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.615,
-        "0.005": 0.62,
-        "0.010": 0.625,
-        "0.020": 0.635
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016574,
-        "0.005": 0.016492,
-        "0.010": 0.016406,
-        "0.020": 0.016224
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794735000",
-      "market_end": "2026-11-15T09:45:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.794393,
-      "market_price": 0.585,
-      "gross_edge": 0.209393,
-      "net_edge_by_buffer": {
-        "0.000": 0.192398,
-        "0.005": 0.18746,
-        "0.010": 0.182524,
-        "0.020": 0.172664
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.585,
-        "0.005": 0.59,
-        "0.010": 0.595,
-        "0.020": 0.605
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016994,
-        "0.005": 0.016933,
-        "0.010": 0.016868,
-        "0.020": 0.016728
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794735900",
-      "market_end": "2026-11-15T10:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.730159,
-      "market_price": 0.685,
-      "gross_edge": 0.045159,
-      "net_edge_by_buffer": {
-        "0.000": 0.030054,
-        "0.005": 0.025186,
-        "0.010": 0.02032,
-        "0.020": 0.0106
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.685,
-        "0.005": 0.69,
-        "0.010": 0.695,
-        "0.020": 0.705
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015104,
-        "0.005": 0.014973,
-        "0.010": 0.014838,
-        "0.020": 0.014558
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794735900",
-      "market_end": "2026-11-15T10:00:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.795349,
-      "market_price": 0.775,
-      "gross_edge": 0.020349,
-      "net_edge_by_buffer": {
-        "0.000": 0.008143,
-        "0.005": 0.003337,
-        "0.010": -0.001465,
-        "0.020": -0.011059
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.775,
-        "0.005": 0.78,
-        "0.010": 0.785,
-        "0.020": 0.795
-      },
-      "fee_by_buffer": {
-        "0.000": 0.012206,
-        "0.005": 0.012012,
-        "0.010": 0.011814,
-        "0.020": 0.011408
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794736800",
-      "market_end": "2026-11-15T10:15:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.743316,
-      "market_price": 0.485,
-      "gross_edge": 0.258316,
-      "net_edge_by_buffer": {
-        "0.000": 0.240831,
-        "0.005": 0.235823,
-        "0.010": 0.230817,
-        "0.020": 0.220817
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.485,
-        "0.005": 0.49,
-        "0.010": 0.495,
-        "0.020": 0.505
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017484,
-        "0.005": 0.017493,
-        "0.010": 0.017498,
-        "0.020": 0.017498
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794736800",
-      "market_end": "2026-11-15T10:15:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.733333,
-      "market_price": 0.755,
-      "gross_edge": -0.021667,
-      "net_edge_by_buffer": {
-        "0.000": -0.034615,
-        "0.005": -0.039435,
-        "0.010": -0.044251,
-        "0.020": -0.053873
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.755,
-        "0.005": 0.76,
-        "0.010": 0.765,
-        "0.020": 0.775
-      },
-      "fee_by_buffer": {
-        "0.000": 0.012948,
-        "0.005": 0.012768,
-        "0.010": 0.012584,
-        "0.020": 0.012206
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794737700",
-      "market_end": "2026-11-15T10:30:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.796296,
-      "market_price": 0.795,
-      "gross_edge": 0.001296,
-      "net_edge_by_buffer": {
-        "0.000": -0.010112,
-        "0.005": -0.014904,
-        "0.010": -0.019692,
-        "0.020": -0.029258
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.795,
-        "0.005": 0.8,
-        "0.010": 0.805,
-        "0.020": 0.815
-      },
-      "fee_by_buffer": {
-        "0.000": 0.011408,
-        "0.005": 0.0112,
-        "0.010": 0.010988,
-        "0.020": 0.010554
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794738600",
-      "market_end": "2026-11-15T10:45:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.661224,
-      "market_price": 0.515,
-      "gross_edge": 0.146224,
-      "net_edge_by_buffer": {
-        "0.000": 0.12874,
-        "0.005": 0.123752,
-        "0.010": 0.118768,
-        "0.020": 0.10881
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.515,
-        "0.005": 0.52,
-        "0.010": 0.525,
-        "0.020": 0.535
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017484,
-        "0.005": 0.017472,
-        "0.010": 0.017456,
-        "0.020": 0.017414
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794738600",
-      "market_end": "2026-11-15T10:45:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.566986,
-      "market_price": 0.665,
-      "gross_edge": -0.098014,
-      "net_edge_by_buffer": {
-        "0.000": -0.113609,
-        "0.005": -0.118491,
-        "0.010": -0.123371,
-        "0.020": -0.133119
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.665,
-        "0.005": 0.67,
-        "0.010": 0.675,
-        "0.020": 0.685
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015594,
-        "0.005": 0.015477,
-        "0.010": 0.015356,
-        "0.020": 0.015104
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794739500",
-      "market_end": "2026-11-15T11:00:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.558763,
-      "market_price": 0.465,
-      "gross_edge": 0.093763,
-      "net_edge_by_buffer": {
-        "0.000": 0.076349,
-        "0.005": 0.071326,
-        "0.010": 0.066307,
-        "0.020": 0.056279
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.465,
-        "0.005": 0.47,
-        "0.010": 0.475,
-        "0.020": 0.485
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017414,
-        "0.005": 0.017437,
-        "0.010": 0.017456,
-        "0.020": 0.017484
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794739500",
-      "market_end": "2026-11-15T11:00:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.65,
-      "market_price": 0.43,
-      "gross_edge": 0.22,
-      "net_edge_by_buffer": {
-        "0.000": 0.202843,
-        "0.005": 0.197796,
-        "0.010": 0.192752,
-        "0.020": 0.182675
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.43,
-        "0.005": 0.435,
-        "0.010": 0.44,
-        "0.020": 0.45
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017157,
-        "0.005": 0.017204,
-        "0.010": 0.017248,
-        "0.020": 0.017325
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794740400",
-      "market_end": "2026-11-15T11:15:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.616016,
-      "market_price": 0.815,
-      "gross_edge": -0.198984,
-      "net_edge_by_buffer": {
-        "0.000": -0.209538,
-        "0.005": -0.214316,
-        "0.010": -0.21909,
-        "0.020": -0.228628
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.815,
-        "0.005": 0.82,
-        "0.010": 0.825,
-        "0.020": 0.835
-      },
-      "fee_by_buffer": {
-        "0.000": 0.010554,
-        "0.005": 0.010332,
-        "0.010": 0.010106,
-        "0.020": 0.009644
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794740400",
-      "market_end": "2026-11-15T11:15:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.796296,
-      "market_price": 0.645,
-      "gross_edge": 0.151296,
-      "net_edge_by_buffer": {
-        "0.000": 0.135268,
-        "0.005": 0.130371,
-        "0.010": 0.125478,
-        "0.020": 0.115702
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.645,
-        "0.005": 0.65,
-        "0.010": 0.655,
-        "0.020": 0.665
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016028,
-        "0.005": 0.015925,
-        "0.010": 0.015818,
-        "0.020": 0.015594
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794741300",
-      "market_end": "2026-11-15T11:30:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.743316,
-      "market_price": 0.645,
-      "gross_edge": 0.098316,
-      "net_edge_by_buffer": {
-        "0.000": 0.082287,
-        "0.005": 0.077391,
-        "0.010": 0.072497,
-        "0.020": 0.062721
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.645,
-        "0.005": 0.65,
-        "0.010": 0.655,
-        "0.020": 0.665
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016028,
-        "0.005": 0.015925,
-        "0.010": 0.015818,
-        "0.020": 0.015594
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794742200",
-      "market_end": "2026-11-15T11:45:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.743316,
-      "market_price": 0.405,
-      "gross_edge": 0.338316,
-      "net_edge_by_buffer": {
-        "0.000": 0.321447,
-        "0.005": 0.316383,
-        "0.010": 0.311321,
-        "0.020": 0.301209
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.405,
-        "0.005": 0.41,
-        "0.010": 0.415,
-        "0.020": 0.425
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016868,
-        "0.005": 0.016933,
-        "0.010": 0.016994,
-        "0.020": 0.017106
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794742200",
-      "market_end": "2026-11-15T11:45:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.749091,
-      "market_price": 0.255,
-      "gross_edge": 0.494091,
-      "net_edge_by_buffer": {
-        "0.000": 0.480793,
-        "0.005": 0.475623,
-        "0.010": 0.470457,
-        "0.020": 0.460135
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.255,
-        "0.005": 0.26,
-        "0.010": 0.265,
-        "0.020": 0.275
-      },
-      "fee_by_buffer": {
-        "0.000": 0.013298,
-        "0.005": 0.013468,
-        "0.010": 0.013634,
-        "0.020": 0.013956
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794743100",
-      "market_end": "2026-11-15T12:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.61807,
-      "market_price": 0.555,
-      "gross_edge": 0.06307,
-      "net_edge_by_buffer": {
-        "0.000": 0.045782,
-        "0.005": 0.040822,
-        "0.010": 0.035866,
-        "0.020": 0.025964
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.555,
-        "0.005": 0.56,
-        "0.010": 0.565,
-        "0.020": 0.575
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017248,
-        "0.010": 0.017204,
-        "0.020": 0.017106
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794743100",
-      "market_end": "2026-11-15T12:00:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.65,
-      "market_price": 0.575,
-      "gross_edge": 0.075,
-      "net_edge_by_buffer": {
-        "0.000": 0.057894,
-        "0.005": 0.052948,
-        "0.010": 0.048006,
-        "0.020": 0.038132
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.575,
-        "0.005": 0.58,
-        "0.010": 0.585,
-        "0.020": 0.595
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017106,
-        "0.005": 0.017052,
-        "0.010": 0.016994,
-        "0.020": 0.016868
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794744000",
-      "market_end": "2026-11-15T12:15:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.618852,
-      "market_price": 0.755,
-      "gross_edge": -0.136148,
-      "net_edge_by_buffer": {
-        "0.000": -0.149096,
-        "0.005": -0.153916,
-        "0.010": -0.158732,
-        "0.020": -0.168354
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.755,
-        "0.005": 0.76,
-        "0.010": 0.765,
-        "0.020": 0.775
-      },
-      "fee_by_buffer": {
-        "0.000": 0.012948,
-        "0.005": 0.012768,
-        "0.010": 0.012584,
-        "0.020": 0.012206
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794744000",
-      "market_end": "2026-11-15T12:15:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.746377,
-      "market_price": 0.645,
-      "gross_edge": 0.101377,
-      "net_edge_by_buffer": {
-        "0.000": 0.085349,
-        "0.005": 0.080452,
-        "0.010": 0.075559,
-        "0.020": 0.065783
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.645,
-        "0.005": 0.65,
-        "0.010": 0.655,
-        "0.020": 0.665
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016028,
-        "0.005": 0.015925,
-        "0.010": 0.015818,
-        "0.020": 0.015594
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794744900",
-      "market_end": "2026-11-15T12:30:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.558763,
-      "market_price": 0.445,
-      "gross_edge": 0.113763,
-      "net_edge_by_buffer": {
-        "0.000": 0.096475,
-        "0.005": 0.091438,
-        "0.010": 0.086405,
-        "0.020": 0.076349
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.445,
-        "0.005": 0.45,
-        "0.010": 0.455,
-        "0.020": 0.465
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017325,
-        "0.010": 0.017358,
-        "0.020": 0.017414
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794744900",
-      "market_end": "2026-11-15T12:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.731959,
-      "market_price": 0.505,
-      "gross_edge": 0.226959,
-      "net_edge_by_buffer": {
-        "0.000": 0.209461,
-        "0.005": 0.204466,
-        "0.010": 0.199475,
-        "0.020": 0.189503
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.505,
-        "0.005": 0.51,
-        "0.010": 0.515,
-        "0.020": 0.525
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017498,
-        "0.005": 0.017493,
-        "0.010": 0.017484,
-        "0.020": 0.017456
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794745800",
-      "market_end": "2026-11-15T12:45:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.559671,
-      "market_price": 0.445,
-      "gross_edge": 0.114671,
-      "net_edge_by_buffer": {
-        "0.000": 0.097383,
-        "0.005": 0.092346,
-        "0.010": 0.087313,
-        "0.020": 0.077257
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.445,
-        "0.005": 0.45,
-        "0.010": 0.455,
-        "0.020": 0.465
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017325,
-        "0.010": 0.017358,
-        "0.020": 0.017414
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794745800",
-      "market_end": "2026-11-15T12:45:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.733333,
-      "market_price": 0.575,
-      "gross_edge": 0.158333,
-      "net_edge_by_buffer": {
-        "0.000": 0.141227,
-        "0.005": 0.136281,
-        "0.010": 0.131339,
-        "0.020": 0.121465
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.575,
-        "0.005": 0.58,
-        "0.010": 0.585,
-        "0.020": 0.595
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017106,
-        "0.005": 0.017052,
-        "0.010": 0.016994,
-        "0.020": 0.016868
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794746700",
-      "market_end": "2026-11-15T13:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.760618,
-      "market_price": 0.465,
-      "gross_edge": 0.295618,
-      "net_edge_by_buffer": {
-        "0.000": 0.278204,
-        "0.005": 0.273181,
-        "0.010": 0.268162,
-        "0.020": 0.258134
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.465,
-        "0.005": 0.47,
-        "0.010": 0.475,
-        "0.020": 0.485
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017414,
-        "0.005": 0.017437,
-        "0.010": 0.017456,
-        "0.020": 0.017484
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794746700",
-      "market_end": "2026-11-15T13:00:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.797235,
-      "market_price": 0.535,
-      "gross_edge": 0.262235,
-      "net_edge_by_buffer": {
-        "0.000": 0.244821,
-        "0.005": 0.239847,
-        "0.010": 0.234877,
-        "0.020": 0.224947
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.535,
-        "0.005": 0.54,
-        "0.010": 0.545,
-        "0.020": 0.555
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017414,
-        "0.005": 0.017388,
-        "0.010": 0.017358,
-        "0.020": 0.017288
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794747600",
-      "market_end": "2026-11-15T13:15:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.662602,
-      "market_price": 0.485,
-      "gross_edge": 0.177602,
-      "net_edge_by_buffer": {
-        "0.000": 0.160117,
-        "0.005": 0.155109,
-        "0.010": 0.150103,
-        "0.020": 0.140103
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.485,
-        "0.005": 0.49,
-        "0.010": 0.495,
-        "0.020": 0.505
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017484,
-        "0.005": 0.017493,
-        "0.010": 0.017498,
-        "0.020": 0.017498
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794747600",
-      "market_end": "2026-11-15T13:15:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.564904,
-      "market_price": 0.555,
-      "gross_edge": 0.009904,
-      "net_edge_by_buffer": {
-        "0.000": -0.007384,
-        "0.005": -0.012344,
-        "0.010": -0.0173,
-        "0.020": -0.027202
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.555,
-        "0.005": 0.56,
-        "0.010": 0.565,
-        "0.020": 0.575
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017248,
-        "0.010": 0.017204,
-        "0.020": 0.017106
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794748500",
-      "market_end": "2026-11-15T13:30:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.615226,
-      "market_price": 0.375,
-      "gross_edge": 0.240226,
-      "net_edge_by_buffer": {
-        "0.000": 0.22382,
-        "0.005": 0.218734,
-        "0.010": 0.213652,
-        "0.020": 0.203498
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.375,
-        "0.005": 0.38,
-        "0.010": 0.385,
-        "0.020": 0.395
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016406,
-        "0.005": 0.016492,
-        "0.010": 0.016574,
-        "0.020": 0.016728
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794748500",
-      "market_end": "2026-11-15T13:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.734694,
-      "market_price": 0.595,
-      "gross_edge": 0.139694,
-      "net_edge_by_buffer": {
-        "0.000": 0.122826,
-        "0.005": 0.117894,
-        "0.010": 0.112966,
-        "0.020": 0.10312
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.595,
-        "0.005": 0.6,
-        "0.010": 0.605,
-        "0.020": 0.615
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016868,
-        "0.005": 0.0168,
-        "0.010": 0.016728,
-        "0.020": 0.016574
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794749400",
-      "market_end": "2026-11-15T13:45:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.730159,
-      "market_price": 0.695,
-      "gross_edge": 0.035159,
-      "net_edge_by_buffer": {
-        "0.000": 0.02032,
-        "0.005": 0.015459,
-        "0.010": 0.0106,
-        "0.020": 0.000894
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.695,
-        "0.005": 0.7,
-        "0.010": 0.705,
-        "0.020": 0.715
-      },
-      "fee_by_buffer": {
-        "0.000": 0.014838,
-        "0.005": 0.0147,
-        "0.010": 0.014558,
-        "0.020": 0.014264
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794749400",
-      "market_end": "2026-11-15T13:45:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.793578,
-      "market_price": 0.685,
-      "gross_edge": 0.108578,
-      "net_edge_by_buffer": {
-        "0.000": 0.093474,
-        "0.005": 0.088605,
-        "0.010": 0.08374,
-        "0.020": 0.07402
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.685,
-        "0.005": 0.69,
-        "0.010": 0.695,
-        "0.020": 0.705
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015104,
-        "0.005": 0.014973,
-        "0.010": 0.014838,
-        "0.020": 0.014558
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794750300",
-      "market_end": "2026-11-15T14:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.613963,
-      "market_price": 0.555,
-      "gross_edge": 0.058963,
-      "net_edge_by_buffer": {
-        "0.000": 0.041675,
-        "0.005": 0.036715,
-        "0.010": 0.031759,
-        "0.020": 0.021857
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.555,
-        "0.005": 0.56,
-        "0.010": 0.565,
-        "0.020": 0.575
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017248,
-        "0.010": 0.017204,
-        "0.020": 0.017106
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794750300",
-      "market_end": "2026-11-15T14:00:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.565947,
-      "market_price": 0.425,
-      "gross_edge": 0.140947,
-      "net_edge_by_buffer": {
-        "0.000": 0.123841,
-        "0.005": 0.11879,
-        "0.010": 0.113743,
-        "0.020": 0.103659
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.425,
-        "0.005": 0.43,
-        "0.010": 0.435,
-        "0.020": 0.445
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017106,
-        "0.005": 0.017157,
-        "0.010": 0.017204,
-        "0.020": 0.017288
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794752100",
-      "market_end": "2026-11-15T14:30:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.560166,
-      "market_price": 0.395,
-      "gross_edge": 0.165166,
-      "net_edge_by_buffer": {
-        "0.000": 0.148438,
-        "0.005": 0.143366,
-        "0.010": 0.138298,
-        "0.020": 0.128172
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.395,
-        "0.005": 0.4,
-        "0.010": 0.405,
-        "0.020": 0.415
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016728,
-        "0.005": 0.0168,
-        "0.010": 0.016868,
-        "0.020": 0.016994
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794752100",
-      "market_end": "2026-11-15T14:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.736041,
-      "market_price": 0.525,
-      "gross_edge": 0.211041,
-      "net_edge_by_buffer": {
-        "0.000": 0.193584,
-        "0.005": 0.188604,
-        "0.010": 0.183626,
-        "0.020": 0.173682
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.525,
-        "0.005": 0.53,
-        "0.010": 0.535,
-        "0.020": 0.545
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017456,
-        "0.005": 0.017437,
-        "0.010": 0.017414,
-        "0.020": 0.017358
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794753000",
-      "market_end": "2026-11-15T14:45:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.616016,
-      "market_price": 0.495,
-      "gross_edge": 0.121016,
-      "net_edge_by_buffer": {
-        "0.000": 0.103518,
-        "0.005": 0.098516,
-        "0.010": 0.093518,
-        "0.020": 0.083532
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.495,
-        "0.005": 0.5,
-        "0.010": 0.505,
-        "0.020": 0.515
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017498,
-        "0.005": 0.0175,
-        "0.010": 0.017498,
-        "0.020": 0.017484
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794753000",
-      "market_end": "2026-11-15T14:45:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.564593,
-      "market_price": 0.505,
-      "gross_edge": 0.059593,
-      "net_edge_by_buffer": {
-        "0.000": 0.042095,
-        "0.005": 0.0371,
-        "0.010": 0.032109,
-        "0.020": 0.022137
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.505,
-        "0.005": 0.51,
-        "0.010": 0.515,
-        "0.020": 0.525
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017498,
-        "0.005": 0.017493,
-        "0.010": 0.017484,
-        "0.020": 0.017456
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794754800",
-      "market_end": "2026-11-15T15:15:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.558091,
-      "market_price": 0.485,
-      "gross_edge": 0.073091,
-      "net_edge_by_buffer": {
-        "0.000": 0.055607,
-        "0.005": 0.050598,
-        "0.010": 0.045593,
-        "0.020": 0.035593
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.485,
-        "0.005": 0.49,
-        "0.010": 0.495,
-        "0.020": 0.505
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017484,
-        "0.005": 0.017493,
-        "0.010": 0.017498,
-        "0.020": 0.017498
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794755700",
-      "market_end": "2026-11-15T15:30:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.61807,
-      "market_price": 0.625,
-      "gross_edge": -0.00693,
-      "net_edge_by_buffer": {
-        "0.000": -0.023336,
-        "0.005": -0.028247,
-        "0.010": -0.033154,
-        "0.020": -0.042958
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.625,
-        "0.005": 0.63,
-        "0.010": 0.635,
-        "0.020": 0.645
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016406,
-        "0.005": 0.016317,
-        "0.010": 0.016224,
-        "0.020": 0.016028
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794755700",
-      "market_end": "2026-11-15T15:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.732323,
-      "market_price": 0.505,
-      "gross_edge": 0.227323,
-      "net_edge_by_buffer": {
-        "0.000": 0.209825,
-        "0.005": 0.20483,
-        "0.010": 0.199839,
-        "0.020": 0.189867
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.505,
-        "0.005": 0.51,
-        "0.010": 0.515,
-        "0.020": 0.525
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017498,
-        "0.005": 0.017493,
-        "0.010": 0.017484,
-        "0.020": 0.017456
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794756600",
-      "market_end": "2026-11-15T15:45:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.743316,
-      "market_price": 0.505,
-      "gross_edge": 0.238316,
-      "net_edge_by_buffer": {
-        "0.000": 0.220817,
-        "0.005": 0.215823,
-        "0.010": 0.210831,
-        "0.020": 0.200859
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.505,
-        "0.005": 0.51,
-        "0.010": 0.515,
-        "0.020": 0.525
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017498,
-        "0.005": 0.017493,
-        "0.010": 0.017484,
-        "0.020": 0.017456
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794756600",
-      "market_end": "2026-11-15T15:45:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.728643,
-      "market_price": 0.665,
-      "gross_edge": 0.063643,
-      "net_edge_by_buffer": {
-        "0.000": 0.048049,
-        "0.005": 0.043166,
-        "0.010": 0.038287,
-        "0.020": 0.028539
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.665,
-        "0.005": 0.67,
-        "0.010": 0.675,
-        "0.020": 0.685
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015594,
-        "0.005": 0.015477,
-        "0.010": 0.015356,
-        "0.020": 0.015104
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794757500",
-      "market_end": "2026-11-15T16:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.618852,
-      "market_price": 0.545,
-      "gross_edge": 0.073852,
-      "net_edge_by_buffer": {
-        "0.000": 0.056494,
-        "0.005": 0.051527,
-        "0.010": 0.046564,
-        "0.020": 0.036648
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.545,
-        "0.005": 0.55,
-        "0.010": 0.555,
-        "0.020": 0.565
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017358,
-        "0.005": 0.017325,
-        "0.010": 0.017288,
-        "0.020": 0.017204
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794757500",
-      "market_end": "2026-11-15T16:00:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.692884,
-      "market_price": 0.615,
-      "gross_edge": 0.077884,
-      "net_edge_by_buffer": {
-        "0.000": 0.06131,
-        "0.005": 0.056392,
-        "0.010": 0.051478,
-        "0.020": 0.04166
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.615,
-        "0.005": 0.62,
-        "0.010": 0.625,
-        "0.020": 0.635
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016574,
-        "0.005": 0.016492,
-        "0.010": 0.016406,
-        "0.020": 0.016224
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794758400",
-      "market_end": "2026-11-15T16:15:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.730159,
-      "market_price": 0.605,
-      "gross_edge": 0.125159,
-      "net_edge_by_buffer": {
-        "0.000": 0.10843,
-        "0.005": 0.103506,
-        "0.010": 0.098584,
-        "0.020": 0.088752
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.605,
-        "0.005": 0.61,
-        "0.010": 0.615,
-        "0.020": 0.625
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016728,
-        "0.005": 0.016653,
-        "0.010": 0.016574,
-        "0.020": 0.016406
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794758400",
-      "market_end": "2026-11-15T16:15:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.793578,
-      "market_price": 0.735,
-      "gross_edge": 0.058578,
-      "net_edge_by_buffer": {
-        "0.000": 0.044944,
-        "0.005": 0.04011,
-        "0.010": 0.03528,
-        "0.020": 0.02563
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.735,
-        "0.005": 0.74,
-        "0.010": 0.745,
-        "0.020": 0.755
-      },
-      "fee_by_buffer": {
-        "0.000": 0.013634,
-        "0.005": 0.013468,
-        "0.010": 0.013298,
-        "0.020": 0.012948
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794759300",
-      "market_end": "2026-11-15T16:30:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.756757,
-      "market_price": 0.475,
-      "gross_edge": 0.281757,
-      "net_edge_by_buffer": {
-        "0.000": 0.264301,
-        "0.005": 0.259285,
-        "0.010": 0.254273,
-        "0.020": 0.244259
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.475,
-        "0.005": 0.48,
-        "0.010": 0.485,
-        "0.020": 0.495
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017456,
-        "0.005": 0.017472,
-        "0.010": 0.017484,
-        "0.020": 0.017498
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794759300",
-      "market_end": "2026-11-15T16:30:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.794521,
-      "market_price": 0.745,
-      "gross_edge": 0.049521,
-      "net_edge_by_buffer": {
-        "0.000": 0.036222,
-        "0.005": 0.031396,
-        "0.010": 0.026572,
-        "0.020": 0.016936
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.745,
-        "0.005": 0.75,
-        "0.010": 0.755,
-        "0.020": 0.765
-      },
-      "fee_by_buffer": {
-        "0.000": 0.013298,
-        "0.005": 0.013125,
-        "0.010": 0.012948,
-        "0.020": 0.012584
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794762000",
-      "market_end": "2026-11-15T17:15:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.662602,
-      "market_price": 0.635,
-      "gross_edge": 0.027602,
-      "net_edge_by_buffer": {
-        "0.000": 0.011377,
-        "0.005": 0.006474,
-        "0.010": 0.001573,
-        "0.020": -0.008217
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.635,
-        "0.005": 0.64,
-        "0.010": 0.645,
-        "0.020": 0.655
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016224,
-        "0.005": 0.016128,
-        "0.010": 0.016028,
-        "0.020": 0.015818
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794762000",
-      "market_end": "2026-11-15T17:15:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.562802,
-      "market_price": 0.555,
-      "gross_edge": 0.007802,
-      "net_edge_by_buffer": {
-        "0.000": -0.009486,
-        "0.005": -0.014446,
-        "0.010": -0.019402,
-        "0.020": -0.029304
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.555,
-        "0.005": 0.56,
-        "0.010": 0.565,
-        "0.020": 0.575
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017248,
-        "0.010": 0.017204,
-        "0.020": 0.017106
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794762900",
-      "market_end": "2026-11-15T17:30:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.557411,
-      "market_price": 0.685,
-      "gross_edge": -0.127589,
-      "net_edge_by_buffer": {
-        "0.000": -0.142693,
-        "0.005": -0.147562,
-        "0.010": -0.152427,
-        "0.020": -0.162147
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.685,
-        "0.005": 0.69,
-        "0.010": 0.695,
-        "0.020": 0.705
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015104,
-        "0.005": 0.014973,
-        "0.010": 0.014838,
-        "0.020": 0.014558
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794762900",
-      "market_end": "2026-11-15T17:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.73,
-      "market_price": 0.605,
-      "gross_edge": 0.125,
-      "net_edge_by_buffer": {
-        "0.000": 0.108272,
-        "0.005": 0.103347,
-        "0.010": 0.098426,
-        "0.020": 0.088594
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.605,
-        "0.005": 0.61,
-        "0.010": 0.615,
-        "0.020": 0.625
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016728,
-        "0.005": 0.016653,
-        "0.010": 0.016574,
-        "0.020": 0.016406
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794763800",
-      "market_end": "2026-11-15T17:45:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.731579,
-      "market_price": 0.605,
-      "gross_edge": 0.126579,
-      "net_edge_by_buffer": {
-        "0.000": 0.109851,
-        "0.005": 0.104926,
-        "0.010": 0.100005,
-        "0.020": 0.090173
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.605,
-        "0.005": 0.61,
-        "0.010": 0.615,
-        "0.020": 0.625
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016728,
-        "0.005": 0.016653,
-        "0.010": 0.016574,
-        "0.020": 0.016406
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794764700",
-      "market_end": "2026-11-15T18:00:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.732984,
-      "market_price": 0.585,
-      "gross_edge": 0.147984,
-      "net_edge_by_buffer": {
-        "0.000": 0.13099,
-        "0.005": 0.126051,
-        "0.010": 0.121116,
-        "0.020": 0.111256
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.585,
-        "0.005": 0.59,
-        "0.010": 0.595,
-        "0.020": 0.605
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016994,
-        "0.005": 0.016933,
-        "0.010": 0.016868,
-        "0.020": 0.016728
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794765600",
-      "market_end": "2026-11-15T18:15:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.744681,
-      "market_price": 0.445,
-      "gross_edge": 0.299681,
-      "net_edge_by_buffer": {
-        "0.000": 0.282393,
-        "0.005": 0.277356,
-        "0.010": 0.272323,
-        "0.020": 0.262267
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.445,
-        "0.005": 0.45,
-        "0.010": 0.455,
-        "0.020": 0.465
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017325,
-        "0.010": 0.017358,
-        "0.020": 0.017414
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794765600",
-      "market_end": "2026-11-15T18:15:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.731343,
-      "market_price": 0.765,
-      "gross_edge": -0.033657,
-      "net_edge_by_buffer": {
-        "0.000": -0.046241,
-        "0.005": -0.051054,
-        "0.010": -0.055863,
-        "0.020": -0.065471
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.765,
-        "0.005": 0.77,
-        "0.010": 0.775,
-        "0.020": 0.785
-      },
-      "fee_by_buffer": {
-        "0.000": 0.012584,
-        "0.005": 0.012397,
-        "0.010": 0.012206,
-        "0.020": 0.011814
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794766500",
-      "market_end": "2026-11-15T18:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.727723,
-      "market_price": 0.855,
-      "gross_edge": -0.127277,
-      "net_edge_by_buffer": {
-        "0.000": -0.135955,
-        "0.005": -0.140705,
-        "0.010": -0.145451,
-        "0.020": -0.154933
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.855,
-        "0.005": 0.86,
-        "0.010": 0.865,
-        "0.020": 0.875
-      },
-      "fee_by_buffer": {
-        "0.000": 0.008678,
-        "0.005": 0.008428,
-        "0.010": 0.008174,
-        "0.020": 0.007656
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794767400",
-      "market_end": "2026-11-15T18:45:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.663968,
-      "market_price": 0.605,
-      "gross_edge": 0.058968,
-      "net_edge_by_buffer": {
-        "0.000": 0.042239,
-        "0.005": 0.037315,
-        "0.010": 0.032393,
-        "0.020": 0.022561
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.605,
-        "0.005": 0.61,
-        "0.010": 0.615,
-        "0.020": 0.625
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016728,
-        "0.005": 0.016653,
-        "0.010": 0.016574,
-        "0.020": 0.016406
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794767400",
-      "market_end": "2026-11-15T18:45:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.724138,
-      "market_price": 0.655,
-      "gross_edge": 0.069138,
-      "net_edge_by_buffer": {
-        "0.000": 0.05332,
-        "0.005": 0.04843,
-        "0.010": 0.043544,
-        "0.020": 0.033782
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.655,
-        "0.005": 0.66,
-        "0.010": 0.665,
-        "0.020": 0.675
-      },
-      "fee_by_buffer": {
-        "0.000": 0.015818,
-        "0.005": 0.015708,
-        "0.010": 0.015594,
-        "0.020": 0.015356
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794768300",
-      "market_end": "2026-11-15T19:00:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.561845,
-      "market_price": 0.555,
-      "gross_edge": 0.006845,
-      "net_edge_by_buffer": {
-        "0.000": -0.010443,
-        "0.005": -0.015403,
-        "0.010": -0.020359,
-        "0.020": -0.030261
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.555,
-        "0.005": 0.56,
-        "0.010": 0.565,
-        "0.020": 0.575
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017288,
-        "0.005": 0.017248,
-        "0.010": 0.017204,
-        "0.020": 0.017106
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794768300",
-      "market_end": "2026-11-15T19:00:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.567961,
-      "market_price": 0.585,
-      "gross_edge": -0.017039,
-      "net_edge_by_buffer": {
-        "0.000": -0.034033,
-        "0.005": -0.038972,
-        "0.010": -0.043907,
-        "0.020": -0.053767
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.585,
-        "0.005": 0.59,
-        "0.010": 0.595,
-        "0.020": 0.605
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016994,
-        "0.005": 0.016933,
-        "0.010": 0.016868,
-        "0.020": 0.016728
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794769200",
-      "market_end": "2026-11-15T19:15:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.561845,
-      "market_price": 0.615,
-      "gross_edge": -0.053155,
-      "net_edge_by_buffer": {
-        "0.000": -0.069729,
-        "0.005": -0.074647,
-        "0.010": -0.079561,
-        "0.020": -0.089379
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.615,
-        "0.005": 0.62,
-        "0.010": 0.625,
-        "0.020": 0.635
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016574,
-        "0.005": 0.016492,
-        "0.010": 0.016406,
-        "0.020": 0.016224
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794769200",
-      "market_end": "2026-11-15T19:15:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.649746,
-      "market_price": 0.475,
-      "gross_edge": 0.174746,
-      "net_edge_by_buffer": {
-        "0.000": 0.15729,
-        "0.005": 0.152274,
-        "0.010": 0.147262,
-        "0.020": 0.137248
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.475,
-        "0.005": 0.48,
-        "0.010": 0.485,
-        "0.020": 0.495
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017456,
-        "0.005": 0.017472,
-        "0.010": 0.017484,
-        "0.020": 0.017498
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794770100",
-      "market_end": "2026-11-15T19:30:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.790909,
-      "market_price": 0.805,
-      "gross_edge": -0.014091,
-      "net_edge_by_buffer": {
-        "0.000": -0.025079,
-        "0.005": -0.029864,
-        "0.010": -0.034645,
-        "0.020": -0.044197
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.805,
-        "0.005": 0.81,
-        "0.010": 0.815,
-        "0.020": 0.825
-      },
-      "fee_by_buffer": {
-        "0.000": 0.010988,
-        "0.005": 0.010773,
-        "0.010": 0.010554,
-        "0.020": 0.010106
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794771000",
-      "market_end": "2026-11-15T19:45:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.614108,
-      "market_price": 0.465,
-      "gross_edge": 0.149108,
-      "net_edge_by_buffer": {
-        "0.000": 0.131694,
-        "0.005": 0.126671,
-        "0.010": 0.121652,
-        "0.020": 0.111624
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.465,
-        "0.005": 0.47,
-        "0.010": 0.475,
-        "0.020": 0.485
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017414,
-        "0.005": 0.017437,
-        "0.010": 0.017456,
-        "0.020": 0.017484
-      },
-      "actual": "UP",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794771000",
-      "market_end": "2026-11-15T19:45:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.570732,
-      "market_price": 0.535,
-      "gross_edge": 0.035732,
-      "net_edge_by_buffer": {
-        "0.000": 0.018317,
-        "0.005": 0.013344,
-        "0.010": 0.008373,
-        "0.020": -0.001557
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.535,
-        "0.005": 0.54,
-        "0.010": 0.545,
-        "0.020": 0.555
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017414,
-        "0.005": 0.017388,
-        "0.010": 0.017358,
-        "0.020": 0.017288
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794771900",
-      "market_end": "2026-11-15T20:00:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.562762,
-      "market_price": 0.535,
-      "gross_edge": 0.027762,
-      "net_edge_by_buffer": {
-        "0.000": 0.010347,
-        "0.005": 0.005374,
-        "0.010": 0.000403,
-        "0.020": -0.009527
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.535,
-        "0.005": 0.54,
-        "0.010": 0.545,
-        "0.020": 0.555
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017414,
-        "0.005": 0.017388,
-        "0.010": 0.017358,
-        "0.020": 0.017288
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794771900",
-      "market_end": "2026-11-15T20:00:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.695489,
-      "market_price": 0.515,
-      "gross_edge": 0.180489,
-      "net_edge_by_buffer": {
-        "0.000": 0.163004,
-        "0.005": 0.158017,
-        "0.010": 0.153032,
-        "0.020": 0.143074
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.515,
-        "0.005": 0.52,
-        "0.010": 0.525,
-        "0.020": 0.535
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017484,
-        "0.005": 0.017472,
-        "0.010": 0.017456,
-        "0.020": 0.017414
-      },
-      "actual": "DOWN",
-      "won": false
-    },
-    {
-      "slug": "btc-updown-15m-1794772800",
-      "market_end": "2026-11-15T20:15:00Z",
-      "entry_minute": 3,
-      "side": "down",
-      "model_probability": 0.734375,
-      "market_price": 0.805,
-      "gross_edge": -0.070625,
-      "net_edge_by_buffer": {
-        "0.000": -0.081613,
-        "0.005": -0.086398,
-        "0.010": -0.091179,
-        "0.020": -0.100731
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.805,
-        "0.005": 0.81,
-        "0.010": 0.815,
-        "0.020": 0.825
-      },
-      "fee_by_buffer": {
-        "0.000": 0.010988,
-        "0.005": 0.010773,
-        "0.010": 0.010554,
-        "0.020": 0.010106
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794772800",
-      "market_end": "2026-11-15T20:15:00Z",
-      "entry_minute": 5,
-      "side": "down",
-      "model_probability": 0.791855,
-      "market_price": 0.875,
-      "gross_edge": -0.083145,
-      "net_edge_by_buffer": {
-        "0.000": -0.090801,
-        "0.005": -0.095537,
-        "0.010": -0.100269,
-        "0.020": -0.109723
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.875,
-        "0.005": 0.88,
-        "0.010": 0.885,
-        "0.020": 0.895
-      },
-      "fee_by_buffer": {
-        "0.000": 0.007656,
-        "0.005": 0.007392,
-        "0.010": 0.007124,
-        "0.020": 0.006578
-      },
-      "actual": "DOWN",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794773700",
-      "market_end": "2026-11-15T20:30:00Z",
-      "entry_minute": 3,
-      "side": "up",
-      "model_probability": 0.561587,
-      "market_price": 0.395,
-      "gross_edge": 0.166587,
-      "net_edge_by_buffer": {
-        "0.000": 0.149858,
-        "0.005": 0.144787,
-        "0.010": 0.139718,
-        "0.020": 0.129592
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.395,
-        "0.005": 0.4,
-        "0.010": 0.405,
-        "0.020": 0.415
-      },
-      "fee_by_buffer": {
-        "0.000": 0.016728,
-        "0.005": 0.0168,
-        "0.010": 0.016868,
-        "0.020": 0.016994
-      },
-      "actual": "UP",
-      "won": true
-    },
-    {
-      "slug": "btc-updown-15m-1794773700",
-      "market_end": "2026-11-15T20:30:00Z",
-      "entry_minute": 5,
-      "side": "up",
-      "model_probability": 0.692884,
-      "market_price": 0.505,
-      "gross_edge": 0.187884,
-      "net_edge_by_buffer": {
-        "0.000": 0.170386,
-        "0.005": 0.165391,
-        "0.010": 0.1604,
-        "0.020": 0.150428
-      },
-      "execution_price_by_buffer": {
-        "0.000": 0.505,
-        "0.005": 0.51,
-        "0.010": 0.515,
-        "0.020": 0.525
-      },
-      "fee_by_buffer": {
-        "0.000": 0.017498,
-        "0.005": 0.017493,
-        "0.010": 0.017484,
-        "0.020": 0.017456
-      },
-      "actual": "UP",
-      "won": true
-    },
     {
       "slug": "btc-updown-15m-1794775500",
       "market_end": "2026-11-15T21:00:00Z",
@@ -64697,9 +62290,2677 @@
       },
       "actual": "UP",
       "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795937400",
+      "market_end": "2026-11-29T07:45:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.555858,
+      "market_price": 0.615,
+      "gross_edge": -0.059142,
+      "net_edge_by_buffer": {
+        "0.000": -0.075716,
+        "0.005": -0.080634,
+        "0.010": -0.085548,
+        "0.020": -0.095366
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.615,
+        "0.005": 0.62,
+        "0.010": 0.625,
+        "0.020": 0.635
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016574,
+        "0.005": 0.016492,
+        "0.010": 0.016406,
+        "0.020": 0.016224
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795937400",
+      "market_end": "2026-11-29T07:45:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.592593,
+      "market_price": 0.465,
+      "gross_edge": 0.127593,
+      "net_edge_by_buffer": {
+        "0.000": 0.110178,
+        "0.005": 0.105156,
+        "0.010": 0.100136,
+        "0.020": 0.090108
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.465,
+        "0.005": 0.47,
+        "0.010": 0.475,
+        "0.020": 0.485
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017437,
+        "0.010": 0.017456,
+        "0.020": 0.017484
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795938300",
+      "market_end": "2026-11-29T08:00:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.591781,
+      "market_price": 0.725,
+      "gross_edge": -0.133219,
+      "net_edge_by_buffer": {
+        "0.000": -0.147175,
+        "0.005": -0.152016,
+        "0.010": -0.156853,
+        "0.020": -0.166517
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.725,
+        "0.005": 0.73,
+        "0.010": 0.735,
+        "0.020": 0.745
+      },
+      "fee_by_buffer": {
+        "0.000": 0.013956,
+        "0.005": 0.013797,
+        "0.010": 0.013634,
+        "0.020": 0.013298
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795938300",
+      "market_end": "2026-11-29T08:00:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.725,
+      "market_price": 0.785,
+      "gross_edge": -0.06,
+      "net_edge_by_buffer": {
+        "0.000": -0.071814,
+        "0.005": -0.076613,
+        "0.010": -0.081408,
+        "0.020": -0.090988
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.785,
+        "0.005": 0.79,
+        "0.010": 0.795,
+        "0.020": 0.805
+      },
+      "fee_by_buffer": {
+        "0.000": 0.011814,
+        "0.005": 0.011613,
+        "0.010": 0.011408,
+        "0.020": 0.010988
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795939200",
+      "market_end": "2026-11-29T08:15:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.685039,
+      "market_price": 0.685,
+      "gross_edge": 3.9e-05,
+      "net_edge_by_buffer": {
+        "0.000": -0.015065,
+        "0.005": -0.019934,
+        "0.010": -0.024799,
+        "0.020": -0.034519
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.685,
+        "0.005": 0.69,
+        "0.010": 0.695,
+        "0.020": 0.705
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015104,
+        "0.005": 0.014973,
+        "0.010": 0.014838,
+        "0.020": 0.014558
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795939200",
+      "market_end": "2026-11-29T08:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.725979,
+      "market_price": 0.815,
+      "gross_edge": -0.089021,
+      "net_edge_by_buffer": {
+        "0.000": -0.099576,
+        "0.005": -0.104353,
+        "0.010": -0.109128,
+        "0.020": -0.118666
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.815,
+        "0.005": 0.82,
+        "0.010": 0.825,
+        "0.020": 0.835
+      },
+      "fee_by_buffer": {
+        "0.000": 0.010554,
+        "0.005": 0.010332,
+        "0.010": 0.010106,
+        "0.020": 0.009644
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795940100",
+      "market_end": "2026-11-29T08:30:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.591781,
+      "market_price": 0.425,
+      "gross_edge": 0.166781,
+      "net_edge_by_buffer": {
+        "0.000": 0.149675,
+        "0.005": 0.144624,
+        "0.010": 0.139577,
+        "0.020": 0.129493
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.425,
+        "0.005": 0.43,
+        "0.010": 0.435,
+        "0.020": 0.445
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017106,
+        "0.005": 0.017157,
+        "0.010": 0.017204,
+        "0.020": 0.017288
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795940100",
+      "market_end": "2026-11-29T08:30:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.592593,
+      "market_price": 0.425,
+      "gross_edge": 0.167593,
+      "net_edge_by_buffer": {
+        "0.000": 0.150486,
+        "0.005": 0.145436,
+        "0.010": 0.140388,
+        "0.020": 0.130304
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.425,
+        "0.005": 0.43,
+        "0.010": 0.435,
+        "0.020": 0.445
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017106,
+        "0.005": 0.017157,
+        "0.010": 0.017204,
+        "0.020": 0.017288
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795941000",
+      "market_end": "2026-11-29T08:45:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.709402,
+      "market_price": 0.675,
+      "gross_edge": 0.034402,
+      "net_edge_by_buffer": {
+        "0.000": 0.019045,
+        "0.005": 0.01417,
+        "0.010": 0.009297,
+        "0.020": -0.000437
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.675,
+        "0.005": 0.68,
+        "0.010": 0.685,
+        "0.020": 0.695
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015356,
+        "0.005": 0.015232,
+        "0.010": 0.015104,
+        "0.020": 0.014838
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795941000",
+      "market_end": "2026-11-29T08:45:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.656109,
+      "market_price": 0.605,
+      "gross_edge": 0.051109,
+      "net_edge_by_buffer": {
+        "0.000": 0.03438,
+        "0.005": 0.029456,
+        "0.010": 0.024534,
+        "0.020": 0.014702
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.605,
+        "0.005": 0.61,
+        "0.010": 0.615,
+        "0.020": 0.625
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016728,
+        "0.005": 0.016653,
+        "0.010": 0.016574,
+        "0.020": 0.016406
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795941900",
+      "market_end": "2026-11-29T09:00:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.635556,
+      "market_price": 0.665,
+      "gross_edge": -0.029444,
+      "net_edge_by_buffer": {
+        "0.000": -0.045039,
+        "0.005": -0.049921,
+        "0.010": -0.054801,
+        "0.020": -0.064549
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.665,
+        "0.005": 0.67,
+        "0.010": 0.675,
+        "0.020": 0.685
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015594,
+        "0.005": 0.015477,
+        "0.010": 0.015356,
+        "0.020": 0.015104
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795941900",
+      "market_end": "2026-11-29T09:00:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.647773,
+      "market_price": 0.325,
+      "gross_edge": 0.322773,
+      "net_edge_by_buffer": {
+        "0.000": 0.307417,
+        "0.005": 0.302296,
+        "0.010": 0.297179,
+        "0.020": 0.286955
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.325,
+        "0.005": 0.33,
+        "0.010": 0.335,
+        "0.020": 0.345
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015356,
+        "0.005": 0.015477,
+        "0.010": 0.015594,
+        "0.020": 0.015818
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795942800",
+      "market_end": "2026-11-29T09:15:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.593407,
+      "market_price": 0.355,
+      "gross_edge": 0.238407,
+      "net_edge_by_buffer": {
+        "0.000": 0.222378,
+        "0.005": 0.217279,
+        "0.010": 0.212182,
+        "0.020": 0.202
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.355,
+        "0.005": 0.36,
+        "0.010": 0.365,
+        "0.020": 0.375
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016028,
+        "0.005": 0.016128,
+        "0.010": 0.016224,
+        "0.020": 0.016406
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795942800",
+      "market_end": "2026-11-29T09:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.595679,
+      "market_price": 0.485,
+      "gross_edge": 0.110679,
+      "net_edge_by_buffer": {
+        "0.000": 0.093195,
+        "0.005": 0.088186,
+        "0.010": 0.083181,
+        "0.020": 0.073181
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.485,
+        "0.005": 0.49,
+        "0.010": 0.495,
+        "0.020": 0.505
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017484,
+        "0.005": 0.017493,
+        "0.010": 0.017498,
+        "0.020": 0.017498
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795943700",
+      "market_end": "2026-11-29T09:30:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.706383,
+      "market_price": 0.655,
+      "gross_edge": 0.051383,
+      "net_edge_by_buffer": {
+        "0.000": 0.035565,
+        "0.005": 0.030675,
+        "0.010": 0.025789,
+        "0.020": 0.016027
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.655,
+        "0.005": 0.66,
+        "0.010": 0.665,
+        "0.020": 0.675
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015818,
+        "0.005": 0.015708,
+        "0.010": 0.015594,
+        "0.020": 0.015356
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795943700",
+      "market_end": "2026-11-29T09:30:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.706827,
+      "market_price": 0.795,
+      "gross_edge": -0.088173,
+      "net_edge_by_buffer": {
+        "0.000": -0.099581,
+        "0.005": -0.104373,
+        "0.010": -0.109161,
+        "0.020": -0.118727
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.795,
+        "0.005": 0.8,
+        "0.010": 0.805,
+        "0.020": 0.815
+      },
+      "fee_by_buffer": {
+        "0.000": 0.011408,
+        "0.005": 0.0112,
+        "0.010": 0.010988,
+        "0.020": 0.010554
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795944600",
+      "market_end": "2026-11-29T09:45:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.688645,
+      "market_price": 0.505,
+      "gross_edge": 0.183645,
+      "net_edge_by_buffer": {
+        "0.000": 0.166146,
+        "0.005": 0.161152,
+        "0.010": 0.15616,
+        "0.020": 0.146188
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.505,
+        "0.005": 0.51,
+        "0.010": 0.515,
+        "0.020": 0.525
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.017493,
+        "0.010": 0.017484,
+        "0.020": 0.017456
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795944600",
+      "market_end": "2026-11-29T09:45:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.594427,
+      "market_price": 0.625,
+      "gross_edge": -0.030573,
+      "net_edge_by_buffer": {
+        "0.000": -0.046979,
+        "0.005": -0.05189,
+        "0.010": -0.056797,
+        "0.020": -0.066601
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.625,
+        "0.005": 0.63,
+        "0.010": 0.635,
+        "0.020": 0.645
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016406,
+        "0.005": 0.016317,
+        "0.010": 0.016224,
+        "0.020": 0.016028
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795945500",
+      "market_end": "2026-11-29T10:00:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.689781,
+      "market_price": 0.79,
+      "gross_edge": -0.100219,
+      "net_edge_by_buffer": {
+        "0.000": -0.111832,
+        "0.005": -0.116627,
+        "0.010": -0.121419,
+        "0.020": -0.130992
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.79,
+        "0.005": 0.795,
+        "0.010": 0.8,
+        "0.020": 0.81
+      },
+      "fee_by_buffer": {
+        "0.000": 0.011613,
+        "0.005": 0.011408,
+        "0.010": 0.0112,
+        "0.020": 0.010773
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795945500",
+      "market_end": "2026-11-29T10:00:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.649194,
+      "market_price": 0.665,
+      "gross_edge": -0.015806,
+      "net_edge_by_buffer": {
+        "0.000": -0.031401,
+        "0.005": -0.036283,
+        "0.010": -0.041163,
+        "0.020": -0.050911
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.665,
+        "0.005": 0.67,
+        "0.010": 0.675,
+        "0.020": 0.685
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015594,
+        "0.005": 0.015477,
+        "0.010": 0.015356,
+        "0.020": 0.015104
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795946400",
+      "market_end": "2026-11-29T10:15:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.589532,
+      "market_price": 0.485,
+      "gross_edge": 0.104532,
+      "net_edge_by_buffer": {
+        "0.000": 0.087047,
+        "0.005": 0.082039,
+        "0.010": 0.077033,
+        "0.020": 0.067033
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.485,
+        "0.005": 0.49,
+        "0.010": 0.495,
+        "0.020": 0.505
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017484,
+        "0.005": 0.017493,
+        "0.010": 0.017498,
+        "0.020": 0.017498
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795946400",
+      "market_end": "2026-11-29T10:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.833333,
+      "market_price": 0.585,
+      "gross_edge": 0.248333,
+      "net_edge_by_buffer": {
+        "0.000": 0.231339,
+        "0.005": 0.2264,
+        "0.010": 0.221465,
+        "0.020": 0.211605
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.585,
+        "0.005": 0.59,
+        "0.010": 0.595,
+        "0.020": 0.605
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016994,
+        "0.005": 0.016933,
+        "0.010": 0.016868,
+        "0.020": 0.016728
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795947300",
+      "market_end": "2026-11-29T10:30:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.94,
+      "market_price": 0.825,
+      "gross_edge": 0.115,
+      "net_edge_by_buffer": {
+        "0.000": 0.104894,
+        "0.005": 0.100123,
+        "0.010": 0.095356,
+        "0.020": 0.085832
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.825,
+        "0.005": 0.83,
+        "0.010": 0.835,
+        "0.020": 0.845
+      },
+      "fee_by_buffer": {
+        "0.000": 0.010106,
+        "0.005": 0.009877,
+        "0.010": 0.009644,
+        "0.020": 0.009168
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795948200",
+      "market_end": "2026-11-29T10:45:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.687273,
+      "market_price": 0.465,
+      "gross_edge": 0.222273,
+      "net_edge_by_buffer": {
+        "0.000": 0.204858,
+        "0.005": 0.199836,
+        "0.010": 0.194816,
+        "0.020": 0.184788
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.465,
+        "0.005": 0.47,
+        "0.010": 0.475,
+        "0.020": 0.485
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017437,
+        "0.010": 0.017456,
+        "0.020": 0.017484
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795948200",
+      "market_end": "2026-11-29T10:45:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.646586,
+      "market_price": 0.54,
+      "gross_edge": 0.106586,
+      "net_edge_by_buffer": {
+        "0.000": 0.089198,
+        "0.005": 0.084228,
+        "0.010": 0.079261,
+        "0.020": 0.069338
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.54,
+        "0.005": 0.545,
+        "0.010": 0.55,
+        "0.020": 0.56
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017388,
+        "0.005": 0.017358,
+        "0.010": 0.017325,
+        "0.020": 0.017248
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795949100",
+      "market_end": "2026-11-29T11:00:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.589532,
+      "market_price": 0.415,
+      "gross_edge": 0.174532,
+      "net_edge_by_buffer": {
+        "0.000": 0.157537,
+        "0.005": 0.15248,
+        "0.010": 0.147425,
+        "0.020": 0.137327
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.415,
+        "0.005": 0.42,
+        "0.010": 0.425,
+        "0.020": 0.435
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016994,
+        "0.005": 0.017052,
+        "0.010": 0.017106,
+        "0.020": 0.017204
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795949100",
+      "market_end": "2026-11-29T11:00:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.540541,
+      "market_price": 0.575,
+      "gross_edge": -0.034459,
+      "net_edge_by_buffer": {
+        "0.000": -0.051566,
+        "0.005": -0.056511,
+        "0.010": -0.061454,
+        "0.020": -0.071328
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.575,
+        "0.005": 0.58,
+        "0.010": 0.585,
+        "0.020": 0.595
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017106,
+        "0.005": 0.017052,
+        "0.010": 0.016994,
+        "0.020": 0.016868
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795950900",
+      "market_end": "2026-11-29T11:30:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.70339,
+      "market_price": 0.595,
+      "gross_edge": 0.10839,
+      "net_edge_by_buffer": {
+        "0.000": 0.091522,
+        "0.005": 0.08659,
+        "0.010": 0.081662,
+        "0.020": 0.071816
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.595,
+        "0.005": 0.6,
+        "0.010": 0.605,
+        "0.020": 0.615
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016868,
+        "0.005": 0.0168,
+        "0.010": 0.016728,
+        "0.020": 0.016574
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795950900",
+      "market_end": "2026-11-29T11:30:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.704,
+      "market_price": 0.745,
+      "gross_edge": -0.041,
+      "net_edge_by_buffer": {
+        "0.000": -0.054298,
+        "0.005": -0.059125,
+        "0.010": -0.063948,
+        "0.020": -0.073584
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.745,
+        "0.005": 0.75,
+        "0.010": 0.755,
+        "0.020": 0.765
+      },
+      "fee_by_buffer": {
+        "0.000": 0.013298,
+        "0.005": 0.013125,
+        "0.010": 0.012948,
+        "0.020": 0.012584
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795951800",
+      "market_end": "2026-11-29T11:45:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.704641,
+      "market_price": 0.725,
+      "gross_edge": -0.020359,
+      "net_edge_by_buffer": {
+        "0.000": -0.034315,
+        "0.005": -0.039156,
+        "0.010": -0.043993,
+        "0.020": -0.053657
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.725,
+        "0.005": 0.73,
+        "0.010": 0.735,
+        "0.020": 0.745
+      },
+      "fee_by_buffer": {
+        "0.000": 0.013956,
+        "0.005": 0.013797,
+        "0.010": 0.013634,
+        "0.020": 0.013298
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795952700",
+      "market_end": "2026-11-29T12:00:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.55,
+      "market_price": 0.435,
+      "gross_edge": 0.115,
+      "net_edge_by_buffer": {
+        "0.000": 0.097796,
+        "0.005": 0.092752,
+        "0.010": 0.087712,
+        "0.020": 0.077642
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.435,
+        "0.005": 0.44,
+        "0.010": 0.445,
+        "0.020": 0.455
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017204,
+        "0.005": 0.017248,
+        "0.010": 0.017288,
+        "0.020": 0.017358
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795952700",
+      "market_end": "2026-11-29T12:00:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.653153,
+      "market_price": 0.395,
+      "gross_edge": 0.258153,
+      "net_edge_by_buffer": {
+        "0.000": 0.241425,
+        "0.005": 0.236353,
+        "0.010": 0.231285,
+        "0.020": 0.221159
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.395,
+        "0.005": 0.4,
+        "0.010": 0.405,
+        "0.020": 0.415
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016728,
+        "0.005": 0.0168,
+        "0.010": 0.016868,
+        "0.020": 0.016994
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795953600",
+      "market_end": "2026-11-29T12:15:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.690909,
+      "market_price": 0.675,
+      "gross_edge": 0.015909,
+      "net_edge_by_buffer": {
+        "0.000": 0.000553,
+        "0.005": -0.004323,
+        "0.010": -0.009195,
+        "0.020": -0.018929
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.675,
+        "0.005": 0.68,
+        "0.010": 0.685,
+        "0.020": 0.695
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015356,
+        "0.005": 0.015232,
+        "0.010": 0.015104,
+        "0.020": 0.014838
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795953600",
+      "market_end": "2026-11-29T12:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.648,
+      "market_price": 0.655,
+      "gross_edge": -0.007,
+      "net_edge_by_buffer": {
+        "0.000": -0.022818,
+        "0.005": -0.027708,
+        "0.010": -0.032594,
+        "0.020": -0.042356
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.655,
+        "0.005": 0.66,
+        "0.010": 0.665,
+        "0.020": 0.675
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015818,
+        "0.005": 0.015708,
+        "0.010": 0.015594,
+        "0.020": 0.015356
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795954500",
+      "market_end": "2026-11-29T12:30:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.589532,
+      "market_price": 0.555,
+      "gross_edge": 0.034532,
+      "net_edge_by_buffer": {
+        "0.000": 0.017243,
+        "0.005": 0.012284,
+        "0.010": 0.007327,
+        "0.020": -0.002575
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.555,
+        "0.005": 0.56,
+        "0.010": 0.565,
+        "0.020": 0.575
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017248,
+        "0.010": 0.017204,
+        "0.020": 0.017106
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795954500",
+      "market_end": "2026-11-29T12:30:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.649402,
+      "market_price": 0.605,
+      "gross_edge": 0.044402,
+      "net_edge_by_buffer": {
+        "0.000": 0.027674,
+        "0.005": 0.022749,
+        "0.010": 0.017828,
+        "0.020": 0.007996
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.605,
+        "0.005": 0.61,
+        "0.010": 0.615,
+        "0.020": 0.625
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016728,
+        "0.005": 0.016653,
+        "0.010": 0.016574,
+        "0.020": 0.016406
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795955400",
+      "market_end": "2026-11-29T12:45:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.72695,
+      "market_price": 0.905,
+      "gross_edge": -0.17805,
+      "net_edge_by_buffer": {
+        "0.000": -0.184068,
+        "0.005": -0.188783,
+        "0.010": -0.193494,
+        "0.020": -0.202906
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.905,
+        "0.005": 0.91,
+        "0.010": 0.915,
+        "0.020": 0.925
+      },
+      "fee_by_buffer": {
+        "0.000": 0.006018,
+        "0.005": 0.005733,
+        "0.010": 0.005444,
+        "0.020": 0.004856
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795956300",
+      "market_end": "2026-11-29T13:00:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.592287,
+      "market_price": 0.485,
+      "gross_edge": 0.107287,
+      "net_edge_by_buffer": {
+        "0.000": 0.089802,
+        "0.005": 0.084794,
+        "0.010": 0.079788,
+        "0.020": 0.069788
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.485,
+        "0.005": 0.49,
+        "0.010": 0.495,
+        "0.020": 0.505
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017484,
+        "0.005": 0.017493,
+        "0.010": 0.017498,
+        "0.020": 0.017498
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795956300",
+      "market_end": "2026-11-29T13:00:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.705179,
+      "market_price": 0.645,
+      "gross_edge": 0.060179,
+      "net_edge_by_buffer": {
+        "0.000": 0.044151,
+        "0.005": 0.039254,
+        "0.010": 0.034361,
+        "0.020": 0.024585
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.645,
+        "0.005": 0.65,
+        "0.010": 0.655,
+        "0.020": 0.665
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016028,
+        "0.005": 0.015925,
+        "0.010": 0.015818,
+        "0.020": 0.015594
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795957200",
+      "market_end": "2026-11-29T13:15:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.632743,
+      "market_price": 0.495,
+      "gross_edge": 0.137743,
+      "net_edge_by_buffer": {
+        "0.000": 0.120245,
+        "0.005": 0.115243,
+        "0.010": 0.110245,
+        "0.020": 0.100259
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.495,
+        "0.005": 0.5,
+        "0.010": 0.505,
+        "0.020": 0.515
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.0175,
+        "0.010": 0.017498,
+        "0.020": 0.017484
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795957200",
+      "market_end": "2026-11-29T13:15:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.541379,
+      "market_price": 0.725,
+      "gross_edge": -0.183621,
+      "net_edge_by_buffer": {
+        "0.000": -0.197577,
+        "0.005": -0.202418,
+        "0.010": -0.207255,
+        "0.020": -0.216919
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.725,
+        "0.005": 0.73,
+        "0.010": 0.735,
+        "0.020": 0.745
+      },
+      "fee_by_buffer": {
+        "0.000": 0.013956,
+        "0.005": 0.013797,
+        "0.010": 0.013634,
+        "0.020": 0.013298
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795958100",
+      "market_end": "2026-11-29T13:30:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.629956,
+      "market_price": 0.505,
+      "gross_edge": 0.124956,
+      "net_edge_by_buffer": {
+        "0.000": 0.107458,
+        "0.005": 0.102463,
+        "0.010": 0.097472,
+        "0.020": 0.0875
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.505,
+        "0.005": 0.51,
+        "0.010": 0.515,
+        "0.020": 0.525
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.017493,
+        "0.010": 0.017484,
+        "0.020": 0.017456
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795958100",
+      "market_end": "2026-11-29T13:30:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.706349,
+      "market_price": 0.755,
+      "gross_edge": -0.048651,
+      "net_edge_by_buffer": {
+        "0.000": -0.061599,
+        "0.005": -0.066419,
+        "0.010": -0.071235,
+        "0.020": -0.080857
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.755,
+        "0.005": 0.76,
+        "0.010": 0.765,
+        "0.020": 0.775
+      },
+      "fee_by_buffer": {
+        "0.000": 0.012948,
+        "0.005": 0.012768,
+        "0.010": 0.012584,
+        "0.020": 0.012206
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795959000",
+      "market_end": "2026-11-29T13:45:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.631579,
+      "market_price": 0.765,
+      "gross_edge": -0.133421,
+      "net_edge_by_buffer": {
+        "0.000": -0.146005,
+        "0.005": -0.150818,
+        "0.010": -0.155627,
+        "0.020": -0.165235
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.765,
+        "0.005": 0.77,
+        "0.010": 0.775,
+        "0.020": 0.785
+      },
+      "fee_by_buffer": {
+        "0.000": 0.012584,
+        "0.005": 0.012397,
+        "0.010": 0.012206,
+        "0.020": 0.011814
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795959000",
+      "market_end": "2026-11-29T13:45:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.650794,
+      "market_price": 0.365,
+      "gross_edge": 0.285794,
+      "net_edge_by_buffer": {
+        "0.000": 0.269569,
+        "0.005": 0.264477,
+        "0.010": 0.259387,
+        "0.020": 0.249219
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.365,
+        "0.005": 0.37,
+        "0.010": 0.375,
+        "0.020": 0.385
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016224,
+        "0.005": 0.016317,
+        "0.010": 0.016406,
+        "0.020": 0.016574
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795959900",
+      "market_end": "2026-11-29T14:00:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.686275,
+      "market_price": 0.555,
+      "gross_edge": 0.131275,
+      "net_edge_by_buffer": {
+        "0.000": 0.113986,
+        "0.005": 0.109027,
+        "0.010": 0.10407,
+        "0.020": 0.094168
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.555,
+        "0.005": 0.56,
+        "0.010": 0.565,
+        "0.020": 0.575
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017248,
+        "0.010": 0.017204,
+        "0.020": 0.017106
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795959900",
+      "market_end": "2026-11-29T14:00:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.834862,
+      "market_price": 0.685,
+      "gross_edge": 0.149862,
+      "net_edge_by_buffer": {
+        "0.000": 0.134758,
+        "0.005": 0.129889,
+        "0.010": 0.125024,
+        "0.020": 0.115304
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.685,
+        "0.005": 0.69,
+        "0.010": 0.695,
+        "0.020": 0.705
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015104,
+        "0.005": 0.014973,
+        "0.010": 0.014838,
+        "0.020": 0.014558
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795960800",
+      "market_end": "2026-11-29T14:15:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.556497,
+      "market_price": 0.505,
+      "gross_edge": 0.051497,
+      "net_edge_by_buffer": {
+        "0.000": 0.033999,
+        "0.005": 0.029004,
+        "0.010": 0.024013,
+        "0.020": 0.014041
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.505,
+        "0.005": 0.51,
+        "0.010": 0.515,
+        "0.020": 0.525
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.017493,
+        "0.010": 0.017484,
+        "0.020": 0.017456
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795960800",
+      "market_end": "2026-11-29T14:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.59306,
+      "market_price": 0.415,
+      "gross_edge": 0.17806,
+      "net_edge_by_buffer": {
+        "0.000": 0.161066,
+        "0.005": 0.156008,
+        "0.010": 0.150954,
+        "0.020": 0.140856
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.415,
+        "0.005": 0.42,
+        "0.010": 0.425,
+        "0.020": 0.435
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016994,
+        "0.005": 0.017052,
+        "0.010": 0.017106,
+        "0.020": 0.017204
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795961700",
+      "market_end": "2026-11-29T14:30:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.59116,
+      "market_price": 0.555,
+      "gross_edge": 0.03616,
+      "net_edge_by_buffer": {
+        "0.000": 0.018872,
+        "0.005": 0.013912,
+        "0.010": 0.008956,
+        "0.020": -0.000946
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.555,
+        "0.005": 0.56,
+        "0.010": 0.565,
+        "0.020": 0.575
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017248,
+        "0.010": 0.017204,
+        "0.020": 0.017106
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795961700",
+      "market_end": "2026-11-29T14:30:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.657658,
+      "market_price": 0.445,
+      "gross_edge": 0.212658,
+      "net_edge_by_buffer": {
+        "0.000": 0.195369,
+        "0.005": 0.190333,
+        "0.010": 0.185299,
+        "0.020": 0.175243
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.445,
+        "0.005": 0.45,
+        "0.010": 0.455,
+        "0.020": 0.465
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017325,
+        "0.010": 0.017358,
+        "0.020": 0.017414
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795963500",
+      "market_end": "2026-11-29T15:00:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.55493,
+      "market_price": 0.445,
+      "gross_edge": 0.10993,
+      "net_edge_by_buffer": {
+        "0.000": 0.092641,
+        "0.005": 0.087605,
+        "0.010": 0.082571,
+        "0.020": 0.072515
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.445,
+        "0.005": 0.45,
+        "0.010": 0.455,
+        "0.020": 0.465
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017325,
+        "0.010": 0.017358,
+        "0.020": 0.017414
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795963500",
+      "market_end": "2026-11-29T15:00:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.727915,
+      "market_price": 0.555,
+      "gross_edge": 0.172915,
+      "net_edge_by_buffer": {
+        "0.000": 0.155627,
+        "0.005": 0.150667,
+        "0.010": 0.145711,
+        "0.020": 0.135809
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.555,
+        "0.005": 0.56,
+        "0.010": 0.565,
+        "0.020": 0.575
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017248,
+        "0.010": 0.017204,
+        "0.020": 0.017106
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795964400",
+      "market_end": "2026-11-29T15:15:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.692029,
+      "market_price": 0.605,
+      "gross_edge": 0.087029,
+      "net_edge_by_buffer": {
+        "0.000": 0.070301,
+        "0.005": 0.065376,
+        "0.010": 0.060455,
+        "0.020": 0.050623
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.605,
+        "0.005": 0.61,
+        "0.010": 0.615,
+        "0.020": 0.625
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016728,
+        "0.005": 0.016653,
+        "0.010": 0.016574,
+        "0.020": 0.016406
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795964400",
+      "market_end": "2026-11-29T15:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.652174,
+      "market_price": 0.695,
+      "gross_edge": -0.042826,
+      "net_edge_by_buffer": {
+        "0.000": -0.057664,
+        "0.005": -0.062526,
+        "0.010": -0.067384,
+        "0.020": -0.07709
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.695,
+        "0.005": 0.7,
+        "0.010": 0.705,
+        "0.020": 0.715
+      },
+      "fee_by_buffer": {
+        "0.000": 0.014838,
+        "0.005": 0.0147,
+        "0.010": 0.014558,
+        "0.020": 0.014264
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795965300",
+      "market_end": "2026-11-29T15:30:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.553672,
+      "market_price": 0.585,
+      "gross_edge": -0.031328,
+      "net_edge_by_buffer": {
+        "0.000": -0.048322,
+        "0.005": -0.053261,
+        "0.010": -0.058196,
+        "0.020": -0.068056
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.585,
+        "0.005": 0.59,
+        "0.010": 0.595,
+        "0.020": 0.605
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016994,
+        "0.005": 0.016933,
+        "0.010": 0.016868,
+        "0.020": 0.016728
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795965300",
+      "market_end": "2026-11-29T15:30:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.70751,
+      "market_price": 0.585,
+      "gross_edge": 0.12251,
+      "net_edge_by_buffer": {
+        "0.000": 0.105516,
+        "0.005": 0.100577,
+        "0.010": 0.095642,
+        "0.020": 0.085782
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.585,
+        "0.005": 0.59,
+        "0.010": 0.595,
+        "0.020": 0.605
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016994,
+        "0.005": 0.016933,
+        "0.010": 0.016868,
+        "0.020": 0.016728
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795966200",
+      "market_end": "2026-11-29T15:45:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.693141,
+      "market_price": 0.445,
+      "gross_edge": 0.248141,
+      "net_edge_by_buffer": {
+        "0.000": 0.230853,
+        "0.005": 0.225816,
+        "0.010": 0.220783,
+        "0.020": 0.210727
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.445,
+        "0.005": 0.45,
+        "0.010": 0.455,
+        "0.020": 0.465
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017325,
+        "0.010": 0.017358,
+        "0.020": 0.017414
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795966200",
+      "market_end": "2026-11-29T15:45:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.536585,
+      "market_price": 0.495,
+      "gross_edge": 0.041585,
+      "net_edge_by_buffer": {
+        "0.000": 0.024087,
+        "0.005": 0.019085,
+        "0.010": 0.014087,
+        "0.020": 0.004101
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.495,
+        "0.005": 0.5,
+        "0.010": 0.505,
+        "0.020": 0.515
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.0175,
+        "0.010": 0.017498,
+        "0.020": 0.017484
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795967100",
+      "market_end": "2026-11-29T16:00:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.690647,
+      "market_price": 0.595,
+      "gross_edge": 0.095647,
+      "net_edge_by_buffer": {
+        "0.000": 0.078779,
+        "0.005": 0.073847,
+        "0.010": 0.068919,
+        "0.020": 0.059073
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.595,
+        "0.005": 0.6,
+        "0.010": 0.605,
+        "0.020": 0.615
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016868,
+        "0.005": 0.0168,
+        "0.010": 0.016728,
+        "0.020": 0.016574
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795967100",
+      "market_end": "2026-11-29T16:00:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.596825,
+      "market_price": 0.675,
+      "gross_edge": -0.078175,
+      "net_edge_by_buffer": {
+        "0.000": -0.093531,
+        "0.005": -0.098407,
+        "0.010": -0.103279,
+        "0.020": -0.113013
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.675,
+        "0.005": 0.68,
+        "0.010": 0.685,
+        "0.020": 0.695
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015356,
+        "0.005": 0.015232,
+        "0.010": 0.015104,
+        "0.020": 0.014838
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795968000",
+      "market_end": "2026-11-29T16:15:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.552408,
+      "market_price": 0.485,
+      "gross_edge": 0.067408,
+      "net_edge_by_buffer": {
+        "0.000": 0.049924,
+        "0.005": 0.044915,
+        "0.010": 0.03991,
+        "0.020": 0.02991
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.485,
+        "0.005": 0.49,
+        "0.010": 0.495,
+        "0.020": 0.505
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017484,
+        "0.005": 0.017493,
+        "0.010": 0.017498,
+        "0.020": 0.017498
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795968000",
+      "market_end": "2026-11-29T16:15:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.708661,
+      "market_price": 0.655,
+      "gross_edge": 0.053661,
+      "net_edge_by_buffer": {
+        "0.000": 0.037843,
+        "0.005": 0.032953,
+        "0.010": 0.028067,
+        "0.020": 0.018305
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.655,
+        "0.005": 0.66,
+        "0.010": 0.665,
+        "0.020": 0.675
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015818,
+        "0.005": 0.015708,
+        "0.010": 0.015594,
+        "0.020": 0.015356
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795968900",
+      "market_end": "2026-11-29T16:30:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.627193,
+      "market_price": 0.465,
+      "gross_edge": 0.162193,
+      "net_edge_by_buffer": {
+        "0.000": 0.144779,
+        "0.005": 0.139756,
+        "0.010": 0.134737,
+        "0.020": 0.124709
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.465,
+        "0.005": 0.47,
+        "0.010": 0.475,
+        "0.020": 0.485
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017437,
+        "0.010": 0.017456,
+        "0.020": 0.017484
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795968900",
+      "market_end": "2026-11-29T16:30:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.705882,
+      "market_price": 0.675,
+      "gross_edge": 0.030882,
+      "net_edge_by_buffer": {
+        "0.000": 0.015526,
+        "0.005": 0.01065,
+        "0.010": 0.005778,
+        "0.020": -0.003956
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.675,
+        "0.005": 0.68,
+        "0.010": 0.685,
+        "0.020": 0.695
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015356,
+        "0.005": 0.015232,
+        "0.010": 0.015104,
+        "0.020": 0.014838
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795969800",
+      "market_end": "2026-11-29T16:45:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.551136,
+      "market_price": 0.405,
+      "gross_edge": 0.146136,
+      "net_edge_by_buffer": {
+        "0.000": 0.129268,
+        "0.005": 0.124203,
+        "0.010": 0.119142,
+        "0.020": 0.10903
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.405,
+        "0.005": 0.41,
+        "0.010": 0.415,
+        "0.020": 0.425
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016868,
+        "0.005": 0.016933,
+        "0.010": 0.016994,
+        "0.020": 0.017106
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795969800",
+      "market_end": "2026-11-29T16:45:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.538462,
+      "market_price": 0.465,
+      "gross_edge": 0.073462,
+      "net_edge_by_buffer": {
+        "0.000": 0.056047,
+        "0.005": 0.051025,
+        "0.010": 0.046005,
+        "0.020": 0.035977
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.465,
+        "0.005": 0.47,
+        "0.010": 0.475,
+        "0.020": 0.485
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017437,
+        "0.010": 0.017456,
+        "0.020": 0.017484
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795970700",
+      "market_end": "2026-11-29T17:00:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.549575,
+      "market_price": 0.495,
+      "gross_edge": 0.054575,
+      "net_edge_by_buffer": {
+        "0.000": 0.037077,
+        "0.005": 0.032075,
+        "0.010": 0.027077,
+        "0.020": 0.017091
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.495,
+        "0.005": 0.5,
+        "0.010": 0.505,
+        "0.020": 0.515
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.0175,
+        "0.010": 0.017498,
+        "0.020": 0.017484
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795970700",
+      "market_end": "2026-11-29T17:00:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.536585,
+      "market_price": 0.535,
+      "gross_edge": 0.001585,
+      "net_edge_by_buffer": {
+        "0.000": -0.015829,
+        "0.005": -0.020803,
+        "0.010": -0.025773,
+        "0.020": -0.035703
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.535,
+        "0.005": 0.54,
+        "0.010": 0.545,
+        "0.020": 0.555
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017388,
+        "0.010": 0.017358,
+        "0.020": 0.017288
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795971600",
+      "market_end": "2026-11-29T17:15:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.550847,
+      "market_price": 0.635,
+      "gross_edge": -0.084153,
+      "net_edge_by_buffer": {
+        "0.000": -0.100377,
+        "0.005": -0.105281,
+        "0.010": -0.110181,
+        "0.020": -0.119971
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.635,
+        "0.005": 0.64,
+        "0.010": 0.645,
+        "0.020": 0.655
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016224,
+        "0.005": 0.016128,
+        "0.010": 0.016028,
+        "0.020": 0.015818
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795971600",
+      "market_end": "2026-11-29T17:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.595541,
+      "market_price": 0.465,
+      "gross_edge": 0.130541,
+      "net_edge_by_buffer": {
+        "0.000": 0.113127,
+        "0.005": 0.108104,
+        "0.010": 0.103085,
+        "0.020": 0.093057
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.465,
+        "0.005": 0.47,
+        "0.010": 0.475,
+        "0.020": 0.485
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017437,
+        "0.010": 0.017456,
+        "0.020": 0.017484
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795972500",
+      "market_end": "2026-11-29T17:30:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.683594,
+      "market_price": 0.705,
+      "gross_edge": -0.021406,
+      "net_edge_by_buffer": {
+        "0.000": -0.035964,
+        "0.005": -0.040819,
+        "0.010": -0.04567,
+        "0.020": -0.055362
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.705,
+        "0.005": 0.71,
+        "0.010": 0.715,
+        "0.020": 0.725
+      },
+      "fee_by_buffer": {
+        "0.000": 0.014558,
+        "0.005": 0.014413,
+        "0.010": 0.014264,
+        "0.020": 0.013956
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795972500",
+      "market_end": "2026-11-29T17:30:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.827273,
+      "market_price": 0.905,
+      "gross_edge": -0.077727,
+      "net_edge_by_buffer": {
+        "0.000": -0.083746,
+        "0.005": -0.08846,
+        "0.010": -0.093172,
+        "0.020": -0.102584
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.905,
+        "0.005": 0.91,
+        "0.010": 0.915,
+        "0.020": 0.925
+      },
+      "fee_by_buffer": {
+        "0.000": 0.006018,
+        "0.005": 0.005733,
+        "0.010": 0.005444,
+        "0.020": 0.004856
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795973400",
+      "market_end": "2026-11-29T17:45:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.553672,
+      "market_price": 0.775,
+      "gross_edge": -0.221328,
+      "net_edge_by_buffer": {
+        "0.000": -0.233534,
+        "0.005": -0.23834,
+        "0.010": -0.243142,
+        "0.020": -0.252736
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.775,
+        "0.005": 0.78,
+        "0.010": 0.785,
+        "0.020": 0.795
+      },
+      "fee_by_buffer": {
+        "0.000": 0.012206,
+        "0.005": 0.012012,
+        "0.010": 0.011814,
+        "0.020": 0.011408
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795973400",
+      "market_end": "2026-11-29T17:45:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.659091,
+      "market_price": 0.72,
+      "gross_edge": -0.060909,
+      "net_edge_by_buffer": {
+        "0.000": -0.075021,
+        "0.005": -0.079865,
+        "0.010": -0.084706,
+        "0.020": -0.094377
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.72,
+        "0.005": 0.725,
+        "0.010": 0.73,
+        "0.020": 0.74
+      },
+      "fee_by_buffer": {
+        "0.000": 0.014112,
+        "0.005": 0.013956,
+        "0.010": 0.013797,
+        "0.020": 0.013468
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795974300",
+      "market_end": "2026-11-29T18:00:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.538194,
+      "market_price": 0.455,
+      "gross_edge": 0.083194,
+      "net_edge_by_buffer": {
+        "0.000": 0.065836,
+        "0.005": 0.060806,
+        "0.010": 0.05578,
+        "0.020": 0.045738
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.455,
+        "0.005": 0.46,
+        "0.010": 0.465,
+        "0.020": 0.475
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017358,
+        "0.005": 0.017388,
+        "0.010": 0.017414,
+        "0.020": 0.017456
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795975200",
+      "market_end": "2026-11-29T18:15:00Z",
+      "entry_minute": 3,
+      "side": "down",
+      "model_probability": 0.691756,
+      "market_price": 0.555,
+      "gross_edge": 0.136756,
+      "net_edge_by_buffer": {
+        "0.000": 0.119468,
+        "0.005": 0.114508,
+        "0.010": 0.109552,
+        "0.020": 0.09965
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.555,
+        "0.005": 0.56,
+        "0.010": 0.565,
+        "0.020": 0.575
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017288,
+        "0.005": 0.017248,
+        "0.010": 0.017204,
+        "0.020": 0.017106
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795975200",
+      "market_end": "2026-11-29T18:15:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.652174,
+      "market_price": 0.72,
+      "gross_edge": -0.067826,
+      "net_edge_by_buffer": {
+        "0.000": -0.081938,
+        "0.005": -0.086782,
+        "0.010": -0.091623,
+        "0.020": -0.101294
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.72,
+        "0.005": 0.725,
+        "0.010": 0.73,
+        "0.020": 0.74
+      },
+      "fee_by_buffer": {
+        "0.000": 0.014112,
+        "0.005": 0.013956,
+        "0.010": 0.013797,
+        "0.020": 0.013468
+      },
+      "actual": "UP",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795977000",
+      "market_end": "2026-11-29T18:45:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.828829,
+      "market_price": 0.875,
+      "gross_edge": -0.046171,
+      "net_edge_by_buffer": {
+        "0.000": -0.053827,
+        "0.005": -0.058563,
+        "0.010": -0.063295,
+        "0.020": -0.072749
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.875,
+        "0.005": 0.88,
+        "0.010": 0.885,
+        "0.020": 0.895
+      },
+      "fee_by_buffer": {
+        "0.000": 0.007656,
+        "0.005": 0.007392,
+        "0.010": 0.007124,
+        "0.020": 0.006578
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795977900",
+      "market_end": "2026-11-29T19:00:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.553977,
+      "market_price": 0.465,
+      "gross_edge": 0.088977,
+      "net_edge_by_buffer": {
+        "0.000": 0.071563,
+        "0.005": 0.06654,
+        "0.010": 0.061521,
+        "0.020": 0.051493
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.465,
+        "0.005": 0.47,
+        "0.010": 0.475,
+        "0.020": 0.485
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017437,
+        "0.010": 0.017456,
+        "0.020": 0.017484
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795977900",
+      "market_end": "2026-11-29T19:00:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.538462,
+      "market_price": 0.46,
+      "gross_edge": 0.078462,
+      "net_edge_by_buffer": {
+        "0.000": 0.061074,
+        "0.005": 0.056047,
+        "0.010": 0.051025,
+        "0.020": 0.04099
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.46,
+        "0.005": 0.465,
+        "0.010": 0.47,
+        "0.020": 0.48
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017388,
+        "0.005": 0.017414,
+        "0.010": 0.017437,
+        "0.020": 0.017472
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795978800",
+      "market_end": "2026-11-29T19:15:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.625551,
+      "market_price": 0.495,
+      "gross_edge": 0.130551,
+      "net_edge_by_buffer": {
+        "0.000": 0.113052,
+        "0.005": 0.108051,
+        "0.010": 0.103052,
+        "0.020": 0.093066
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.495,
+        "0.005": 0.5,
+        "0.010": 0.505,
+        "0.020": 0.515
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.0175,
+        "0.010": 0.017498,
+        "0.020": 0.017484
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795978800",
+      "market_end": "2026-11-29T19:15:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.534965,
+      "market_price": 0.705,
+      "gross_edge": -0.170035,
+      "net_edge_by_buffer": {
+        "0.000": -0.184593,
+        "0.005": -0.189448,
+        "0.010": -0.194299,
+        "0.020": -0.203991
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.705,
+        "0.005": 0.71,
+        "0.010": 0.715,
+        "0.020": 0.725
+      },
+      "fee_by_buffer": {
+        "0.000": 0.014558,
+        "0.005": 0.014413,
+        "0.010": 0.014264,
+        "0.020": 0.013956
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795979700",
+      "market_end": "2026-11-29T19:30:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.622807,
+      "market_price": 0.525,
+      "gross_edge": 0.097807,
+      "net_edge_by_buffer": {
+        "0.000": 0.080351,
+        "0.005": 0.07537,
+        "0.010": 0.070393,
+        "0.020": 0.060449
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.525,
+        "0.005": 0.53,
+        "0.010": 0.535,
+        "0.020": 0.545
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017456,
+        "0.005": 0.017437,
+        "0.010": 0.017414,
+        "0.020": 0.017358
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795979700",
+      "market_end": "2026-11-29T19:30:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.592357,
+      "market_price": 0.405,
+      "gross_edge": 0.187357,
+      "net_edge_by_buffer": {
+        "0.000": 0.170488,
+        "0.005": 0.165424,
+        "0.010": 0.160362,
+        "0.020": 0.15025
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.405,
+        "0.005": 0.41,
+        "0.010": 0.415,
+        "0.020": 0.425
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016868,
+        "0.005": 0.016933,
+        "0.010": 0.016994,
+        "0.020": 0.017106
+      },
+      "actual": "DOWN",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795980600",
+      "market_end": "2026-11-29T19:45:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.549858,
+      "market_price": 0.465,
+      "gross_edge": 0.084858,
+      "net_edge_by_buffer": {
+        "0.000": 0.067443,
+        "0.005": 0.062421,
+        "0.010": 0.057401,
+        "0.020": 0.047373
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.465,
+        "0.005": 0.47,
+        "0.010": 0.475,
+        "0.020": 0.485
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017414,
+        "0.005": 0.017437,
+        "0.010": 0.017456,
+        "0.020": 0.017484
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795980600",
+      "market_end": "2026-11-29T19:45:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.531469,
+      "market_price": 0.625,
+      "gross_edge": -0.093531,
+      "net_edge_by_buffer": {
+        "0.000": -0.109938,
+        "0.005": -0.114848,
+        "0.010": -0.119756,
+        "0.020": -0.12956
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.625,
+        "0.005": 0.63,
+        "0.010": 0.635,
+        "0.020": 0.645
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016406,
+        "0.005": 0.016317,
+        "0.010": 0.016224,
+        "0.020": 0.016028
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795981500",
+      "market_end": "2026-11-29T20:00:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.531469,
+      "market_price": 0.585,
+      "gross_edge": -0.053531,
+      "net_edge_by_buffer": {
+        "0.000": -0.070526,
+        "0.005": -0.075464,
+        "0.010": -0.0804,
+        "0.020": -0.09026
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.585,
+        "0.005": 0.59,
+        "0.010": 0.595,
+        "0.020": 0.605
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016994,
+        "0.005": 0.016933,
+        "0.010": 0.016868,
+        "0.020": 0.016728
+      },
+      "actual": "UP",
+      "won": true
+    },
+    {
+      "slug": "btc-updown-15m-1795982400",
+      "market_end": "2026-11-29T20:15:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.705882,
+      "market_price": 0.585,
+      "gross_edge": 0.120882,
+      "net_edge_by_buffer": {
+        "0.000": 0.103888,
+        "0.005": 0.098949,
+        "0.010": 0.094014,
+        "0.020": 0.084154
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.585,
+        "0.005": 0.59,
+        "0.010": 0.595,
+        "0.020": 0.605
+      },
+      "fee_by_buffer": {
+        "0.000": 0.016994,
+        "0.005": 0.016933,
+        "0.010": 0.016868,
+        "0.020": 0.016728
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795982400",
+      "market_end": "2026-11-29T20:15:00Z",
+      "entry_minute": 5,
+      "side": "up",
+      "model_probability": 0.657534,
+      "market_price": 0.765,
+      "gross_edge": -0.107466,
+      "net_edge_by_buffer": {
+        "0.000": -0.12005,
+        "0.005": -0.124863,
+        "0.010": -0.129672,
+        "0.020": -0.13928
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.765,
+        "0.005": 0.77,
+        "0.010": 0.775,
+        "0.020": 0.785
+      },
+      "fee_by_buffer": {
+        "0.000": 0.012584,
+        "0.005": 0.012397,
+        "0.010": 0.012206,
+        "0.020": 0.011814
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795983300",
+      "market_end": "2026-11-29T20:30:00Z",
+      "entry_minute": 3,
+      "side": "up",
+      "model_probability": 0.702929,
+      "market_price": 0.345,
+      "gross_edge": 0.357929,
+      "net_edge_by_buffer": {
+        "0.000": 0.342111,
+        "0.005": 0.337004,
+        "0.010": 0.331901,
+        "0.020": 0.321705
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.345,
+        "0.005": 0.35,
+        "0.010": 0.355,
+        "0.020": 0.365
+      },
+      "fee_by_buffer": {
+        "0.000": 0.015818,
+        "0.005": 0.015925,
+        "0.010": 0.016028,
+        "0.020": 0.016224
+      },
+      "actual": "DOWN",
+      "won": false
+    },
+    {
+      "slug": "btc-updown-15m-1795983300",
+      "market_end": "2026-11-29T20:30:00Z",
+      "entry_minute": 5,
+      "side": "down",
+      "model_probability": 0.592357,
+      "market_price": 0.505,
+      "gross_edge": 0.087357,
+      "net_edge_by_buffer": {
+        "0.000": 0.069858,
+        "0.005": 0.064864,
+        "0.010": 0.059872,
+        "0.020": 0.0499
+      },
+      "execution_price_by_buffer": {
+        "0.000": 0.505,
+        "0.005": 0.51,
+        "0.010": 0.515,
+        "0.020": 0.525
+      },
+      "fee_by_buffer": {
+        "0.000": 0.017498,
+        "0.005": 0.017493,
+        "0.010": 0.017484,
+        "0.020": 0.017456
+      },
+      "actual": "DOWN",
+      "won": true
     }
   ],
-  "skipped": 1230,
+  "skipped": 1239,
   "status": "research_only_execution_stress_test",
   "notes": [
     "A trade is evaluated only once per market/entry minute and then filtered independently by net edge threshold.",
